@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Corpus review</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="login" class="screen">
+    <h1>Corpus review</h1>
+    <p>Who are you?</p>
+    <div id="annotator-buttons" class="button-row"></div>
+  </div>
+
+  <div id="main" class="screen hidden">
+    <header>
+      <span id="whoami"></span>
+      <nav>
+        <button data-view="sentences" class="active">Sentences</button>
+        <button data-view="transcript">Transcript</button>
+        <button data-view="progress">Progress</button>
+        <button id="switch-user">switch user</button>
+      </nav>
+    </header>
+
+    <!-- ================= sentences: negation cue/scope, text only ================= -->
+    <section id="view-sentences">
+      <div id="done-banner" class="hidden">Nothing left in your queue. 🎉</div>
+
+      <div id="sentence-panel" class="hidden">
+        <div class="meta">
+          <span id="sent-title"></span>
+          <span id="sent-progress" class="muted"></span>
+        </div>
+
+        <div id="words-wrap">
+          <div id="words"></div>
+          <svg id="cue-arrows"></svg>
+        </div>
+
+        <div class="groups-bar">
+          <span class="muted">Negations in this sentence:</span>
+          <div id="group-tabs"></div>
+          <button id="add-group" type="button">+ negation</button>
+          <div class="pick-mode">
+            <button type="button" class="mode-btn" data-mode="cue">cue</button>
+            <button type="button" class="mode-btn" data-mode="scope">scope</button>
+          </div>
+        </div>
+        <p class="hint">
+          Click a word for the cue, then click its scope word(s) — an arrow points from cue
+          to scope. Switch the cue/scope buttons above to add another cue word or go back to
+          picking cue. Scope words can belong to more than one negation; click a word
+          again (in the same negation) to remove just that link. A plain click marks the whole
+          word — drag across part of a word, like selecting text, to mark just that part
+          instead (e.g. a prefix such as "un-").
+          Shortcuts (not while typing a note): <kbd>Enter</kbd> submit &amp; next,
+          <kbd>Esc</kbd> skip, <kbd>G</kbd> new negation,
+          <kbd>1</kbd>-<kbd>9</kbd> switch negation.
+        </p>
+
+        <label class="checkbox-row">
+          <input type="checkbox" id="garbled"> Transcript is garbled/unclear here
+        </label>
+        <textarea id="note" placeholder="Note (optional)"></textarea>
+
+        <div class="actions">
+          <button id="submit-btn" class="primary" type="button">Submit &amp; next</button>
+          <button id="skip-btn" type="button">Skip for now</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= transcript: one audio file, correct the reference transcript ================= -->
+    <section id="view-transcript" class="hidden">
+      <div id="doc-list-panel">
+        <p class="muted">Your assigned audio files. Click one to open it.</p>
+        <table id="doc-table"></table>
+      </div>
+
+      <div id="doc-editor-panel" class="hidden">
+        <button id="doc-back" type="button">&larr; back to list</button>
+        <div class="meta">
+          <span id="doc-title"></span>
+          <span id="doc-progress" class="muted"></span>
+        </div>
+        <p class="hint">
+          Click a line, or click/drag on the waveform, to jump the audio there — use the
+          waveform to spot and skip silences. Each line is a normal editable paragraph —
+          click in and type or paste like any text field; clear a line entirely to mark it as
+          not actually said. Use the "+ add line" bar above/below any line (including the very
+          top and bottom) to insert a whole missing line.
+          Shortcuts (not while typing): <kbd>space</kbd> play/pause,
+          <kbd>&larr;</kbd>/<kbd>&rarr;</kbd> seek 1s.
+        </p>
+        <div id="doc-audio-sticky">
+          <div id="doc-waveform-status" class="muted"></div>
+          <div class="waveform-wrap">
+            <canvas id="doc-waveform"></canvas>
+            <canvas id="doc-waveform-overlay"></canvas>
+          </div>
+          <audio id="doc-player" controls></audio>
+        </div>
+        <div id="doc-lines"></div>
+
+        <textarea id="doc-note" placeholder="Note (optional)"></textarea>
+        <label class="checkbox-row">
+          <input type="checkbox" id="doc-done"> Fully reviewed
+        </label>
+        <div class="actions">
+          <button id="doc-save-btn" class="primary" type="button">Save</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= progress ================= -->
+    <section id="view-progress" class="hidden">
+      <h2>Sentences (negation cue/scope)</h2>
+      <table id="progress-table"></table>
+      <h2>Transcript (one file per annotator)</h2>
+      <table id="doc-progress-table"></table>
+      <h2>Pairwise agreement on sentences (Cohen's &kappa;, word-level cue/scope)</h2>
+      <table id="agreement-table"></table>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

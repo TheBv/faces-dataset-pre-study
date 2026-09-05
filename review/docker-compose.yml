@@ -1,0 +1,13 @@
+services:
+  negation-review:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      NEGATION_ANNOTATORS: "Leon,Patrick,Andy"
+      TRANSCRIPT_ANNOTATORS: "Leon,Patrick,Daniel,Mevlüt,Maxim"
+      TRANSCRIPTS_DIR: /app/transcripts
+    volumes:
+      - ../../../../transcription_output:/app/transcripts:ro
+      - ./state:/app/state
+    restart: unless-stopped
