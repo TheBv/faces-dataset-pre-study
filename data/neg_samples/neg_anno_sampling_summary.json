@@ -1,22 +1,22 @@
 {
-  "requested_sample_size": 2000,
-  "total_sentences_available": 6005,
-  "total_sentences_sampled": 2000,
-  "total_interviewer_sentences_available": 3690,
-  "total_interviewee_sentences_available": 2315,
-  "total_interviewer_sentences_sampled": 849,
-  "total_interviewee_sentences_sampled": 1151,
+  "requested_sample_size": 1601,
+  "total_sentences_available": 3638,
+  "total_sentences_sampled": 1601,
+  "total_interviewer_sentences_available": 2730,
+  "total_interviewee_sentences_available": 908,
+  "total_interviewer_sentences_sampled": 977,
+  "total_interviewee_sentences_sampled": 624,
   "total_interviewer_turns": 2063,
   "total_interviewee_turns": 2067,
-  "total_interviewer_turns_eligible": 1722,
-  "total_interviewee_turns_eligible": 1713,
-  "total_interviewer_turns_sampled": 636,
-  "total_interviewee_turns_sampled": 917,
-  "total_turns_sampled": 1553,
-  "percentage_interviewer": 42.449999999999996,
-  "percentage_interviewee": 57.550000000000004,
-  "minimum_sentences_per_interview": 74,
-  "maximum_sentences_per_interview": 75,
+  "total_interviewer_turns_eligible": 1405,
+  "total_interviewee_turns_eligible": 686,
+  "total_interviewer_turns_sampled": 702,
+  "total_interviewee_turns_sampled": 493,
+  "total_turns_sampled": 1195,
+  "percentage_interviewer": 61.02435977514054,
+  "percentage_interviewee": 38.97564022485946,
+  "minimum_sentences_per_interview": 59,
+  "maximum_sentences_per_interview": 60,
   "number_of_interviews_represented": 27,
   "number_of_unique_interviewees": 27,
   "number_of_unique_interviewers": 3,
@@ -25,20 +25,20 @@
   "interviewer_balance_scope": "complete_corpus",
   "interviewer_balance_exact": false,
   "interviewer_sentence_quota_each": null,
-  "preferred_interviewer_sentence_quota_each": 414,
+  "preferred_interviewer_sentence_quota_each": 403,
   "interviewer_balance_exact_at_allocation": false,
   "interviewer_sentence_quotas_at_allocation": [
     {
       "interviewer_id": 3,
-      "sentence_quota": 128
+      "sentence_quota": 102
     },
     {
       "interviewer_id": 4,
-      "sentence_quota": 140
+      "sentence_quota": 321
     },
     {
       "interviewer_id": 5,
-      "sentence_quota": 152
+      "sentence_quota": 540
     }
   ],
   "interviewer_balance_relaxed_for_candidate_capacity": true,
@@ -48,28 +48,28 @@
     {
       "interviewer_id": 3,
       "interviews_conducted": 2,
-      "sentences_available": 296,
-      "sentences_sampled": 112,
+      "sentences_available": 225,
+      "sentences_sampled": 102,
       "train_sentences_sampled": 0,
-      "val_sentences_sampled": 64,
-      "test_sentences_sampled": 48
+      "val_sentences_sampled": 50,
+      "test_sentences_sampled": 52
     },
     {
       "interviewer_id": 4,
       "interviews_conducted": 6,
-      "sentences_available": 962,
-      "sentences_sampled": 283,
-      "train_sentences_sampled": 179,
-      "val_sentences_sampled": 51,
-      "test_sentences_sampled": 53
+      "sentences_available": 679,
+      "sentences_sampled": 296,
+      "train_sentences_sampled": 198,
+      "val_sentences_sampled": 49,
+      "test_sentences_sampled": 49
     },
     {
       "interviewer_id": 5,
       "interviews_conducted": 19,
-      "sentences_available": 2432,
-      "sentences_sampled": 454,
-      "train_sentences_sampled": 410,
-      "val_sentences_sampled": 34,
+      "sentences_available": 1826,
+      "sentences_sampled": 579,
+      "train_sentences_sampled": 534,
+      "val_sentences_sampled": 35,
       "test_sentences_sampled": 10
     }
   ],
@@ -78,214 +78,214 @@
       "speaker_role": "Interviewer",
       "speaker_id": 3,
       "interviews_represented": 2,
-      "sentences_available": 296,
-      "sentences_sampled": 112
+      "sentences_available": 225,
+      "sentences_sampled": 102
     },
     {
       "speaker_role": "Interviewer",
       "speaker_id": 4,
       "interviews_represented": 6,
-      "sentences_available": 962,
-      "sentences_sampled": 283
+      "sentences_available": 679,
+      "sentences_sampled": 296
     },
     {
       "speaker_role": "Interviewer",
       "speaker_id": 5,
       "interviews_represented": 19,
-      "sentences_available": 2432,
-      "sentences_sampled": 454
+      "sentences_available": 1826,
+      "sentences_sampled": 579
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 2,
       "interviews_represented": 1,
-      "sentences_available": 84,
-      "sentences_sampled": 34
+      "sentences_available": 30,
+      "sentences_sampled": 10
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 3,
       "interviews_represented": 1,
-      "sentences_available": 116,
-      "sentences_sampled": 17
+      "sentences_available": 36,
+      "sentences_sampled": 10
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 4,
       "interviews_represented": 1,
-      "sentences_available": 128,
+      "sentences_available": 67,
       "sentences_sampled": 10
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 5,
       "interviews_represented": 1,
-      "sentences_available": 112,
-      "sentences_sampled": 23
+      "sentences_available": 43,
+      "sentences_sampled": 10
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 7,
       "interviews_represented": 1,
-      "sentences_available": 53,
-      "sentences_sampled": 26
+      "sentences_available": 7,
+      "sentences_sampled": 7
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 8,
       "interviews_represented": 1,
-      "sentences_available": 76,
-      "sentences_sampled": 43
+      "sentences_available": 19,
+      "sentences_sampled": 19
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 12,
       "interviews_represented": 1,
-      "sentences_available": 52,
-      "sentences_sampled": 31
+      "sentences_available": 20,
+      "sentences_sampled": 17
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 14,
       "interviews_represented": 1,
-      "sentences_available": 120,
-      "sentences_sampled": 69
+      "sentences_available": 56,
+      "sentences_sampled": 53
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 15,
       "interviews_represented": 1,
-      "sentences_available": 52,
-      "sentences_sampled": 41
+      "sentences_available": 24,
+      "sentences_sampled": 20
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 16,
       "interviews_represented": 1,
-      "sentences_available": 77,
-      "sentences_sampled": 56
+      "sentences_available": 28,
+      "sentences_sampled": 28
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 17,
       "interviews_represented": 1,
-      "sentences_available": 79,
-      "sentences_sampled": 45
+      "sentences_available": 23,
+      "sentences_sampled": 23
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 18,
       "interviews_represented": 1,
-      "sentences_available": 63,
-      "sentences_sampled": 29
+      "sentences_available": 6,
+      "sentences_sampled": 6
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 20,
       "interviews_represented": 1,
-      "sentences_available": 143,
-      "sentences_sampled": 69
+      "sentences_available": 65,
+      "sentences_sampled": 55
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 21,
       "interviews_represented": 1,
-      "sentences_available": 64,
-      "sentences_sampled": 43
+      "sentences_available": 13,
+      "sentences_sampled": 12
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 23,
       "interviews_represented": 1,
-      "sentences_available": 57,
-      "sentences_sampled": 51
+      "sentences_available": 31,
+      "sentences_sampled": 30
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 24,
       "interviews_represented": 1,
-      "sentences_available": 74,
-      "sentences_sampled": 52
+      "sentences_available": 31,
+      "sentences_sampled": 27
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 25,
       "interviews_represented": 1,
-      "sentences_available": 89,
-      "sentences_sampled": 50
+      "sentences_available": 23,
+      "sentences_sampled": 22
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 27,
       "interviews_represented": 1,
-      "sentences_available": 95,
-      "sentences_sampled": 21
+      "sentences_available": 33,
+      "sentences_sampled": 10
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 28,
       "interviews_represented": 1,
-      "sentences_available": 89,
-      "sentences_sampled": 26
+      "sentences_available": 28,
+      "sentences_sampled": 10
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 29,
       "interviews_represented": 1,
-      "sentences_available": 111,
-      "sentences_sampled": 63
+      "sentences_available": 49,
+      "sentences_sampled": 41
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 30,
       "interviews_represented": 1,
-      "sentences_available": 71,
-      "sentences_sampled": 48
+      "sentences_available": 35,
+      "sentences_sampled": 29
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 31,
       "interviews_represented": 1,
-      "sentences_available": 80,
-      "sentences_sampled": 49
+      "sentences_available": 22,
+      "sentences_sampled": 22
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 32,
       "interviews_represented": 1,
-      "sentences_available": 100,
-      "sentences_sampled": 40
+      "sentences_available": 53,
+      "sentences_sampled": 10
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 33,
       "interviews_represented": 1,
-      "sentences_available": 119,
-      "sentences_sampled": 64
+      "sentences_available": 68,
+      "sentences_sampled": 49
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 34,
       "interviews_represented": 1,
-      "sentences_available": 58,
-      "sentences_sampled": 40
+      "sentences_available": 24,
+      "sentences_sampled": 24
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 35,
       "interviews_represented": 1,
-      "sentences_available": 110,
-      "sentences_sampled": 69
+      "sentences_available": 50,
+      "sentences_sampled": 49
     },
     {
       "speaker_role": "Interviewee",
       "speaker_id": 36,
       "interviews_represented": 1,
-      "sentences_available": 43,
-      "sentences_sampled": 42
+      "sentences_available": 24,
+      "sentences_sampled": 21
     }
   ],
-  "minimum_samples_for_any_speaker": 10,
+  "minimum_samples_for_any_speaker": 6,
   "minimum_role_sample_relaxed_for_interviewer_balance": true,
   "minimum_role_sample_relaxation_scope": "training_interviews_only",
   "held_out_minimum_role_sample_enforced": true,
@@ -294,12 +294,12 @@
   "number_of_train_interviews": 21,
   "number_of_val_interviews": 3,
   "number_of_test_interviews": 3,
-  "train_sentences_available": 4555,
-  "val_sentences_available": 757,
-  "test_sentences_available": 693,
-  "train_sentences_sampled": 1556,
-  "val_sentences_sampled": 222,
-  "test_sentences_sampled": 222,
+  "train_sentences_available": 2739,
+  "val_sentences_available": 466,
+  "test_sentences_available": 433,
+  "train_sentences_sampled": 1246,
+  "val_sentences_sampled": 178,
+  "test_sentences_sampled": 177,
   "random_seed": 42,
   "minimum_role_sample": 10,
   "number_of_position_strata": 5,
@@ -315,22 +315,22 @@
   "empty_turns_removed": 4305,
   "clean_turns": 4130,
   "technical_artifact_sentences_removed": 21,
-  "sentence_candidates_excluded_by_quality": 651,
+  "sentence_candidates_excluded_by_quality": 3018,
   "sentence_quality_exclusion_counts": {
-    "dependent_unpunctuated_fragment": 10,
-    "incomplete_final_syntax": 534,
-    "leading_question_fragment": 18,
-    "multi_clause_unpunctuated_span": 16,
-    "non_finite_infinitive_fragment": 10,
-    "overlong_unpunctuated_span": 10,
+    "incomplete_final_syntax": 218,
+    "leading_question_fragment": 17,
+    "lowercase_sentence_start": 360,
+    "missing_terminal_punctuation": 342,
     "technical_artifact": 21,
-    "truncated_ellipsis": 53
+    "too_few_words": 2050,
+    "truncated_ellipsis": 31
   },
   "maximum_sentence_tokens": 120,
-  "maximum_unpunctuated_sentence_tokens": 35,
+  "minimum_sentence_tokens": 4,
+  "mandatory_sentence_form": "at least 4 words, a capital-letter start, and terminal '.', '!' or '?' without a truncating ellipsis",
   "minimum_fragment_tokens_for_review": 4,
   "sentence_boundary_policy": "German spaCy boundaries reconciled with transcript punctuation; unsupported parser-only boundaries are merged and conservative capitalised question/pronoun starts may split ASR run-ons.",
-  "cross_turn_sentences_for_review": 658,
+  "cross_turn_sentences_for_review": 528,
   "dialogue_order_source": "chronological database turns",
   "turn_provenance": "Uses query-provided turn IDs when present; otherwise source_turn_ids are stable one-based positions in each interview's query2 turns array.",
   "chunk_provenance": "source_chunk_ids is retained when the query result provides chunk IDs; query2's current result shape does not, so the field is otherwise empty.",
@@ -339,72 +339,72 @@
   "annotation_presentation_randomized": true,
   "annotation_presentation_order_scope": "complete_sample",
   "double_annotation_fraction": 0.1,
-  "double_annotation_items": 200,
+  "double_annotation_items": 160,
   "double_annotation_selection": "systematic_across_seeded_random_presentation_order",
   "annotation_context_source": "cleaned_chronological_query2_turns",
   "deduplication_scope": "complete_corpus_across_interviews_and_roles",
   "deduplication_normalisation": "Unicode NFKC, case-folding, punctuation removal, whitespace collapse",
   "near_duplicate_similarity": "difflib.SequenceMatcher_ratio",
-  "near_duplicate_similarity_threshold": 0.92,
+  "near_duplicate_similarity_threshold": 1.0,
   "near_duplicate_min_tokens": 6,
   "near_duplicate_requires_shared_token_trigram": true,
-  "source_sentence_candidates": 6005,
-  "similarity_clusters": 2769,
-  "duplicate_similarity_clusters": 345,
-  "sentences_in_duplicate_similarity_clusters": 3581,
-  "largest_similarity_cluster": 153,
-  "exact_duplicate_normalised_forms": 407,
-  "exact_redundant_candidates": 2727,
-  "near_duplicate_links": 1622,
+  "source_sentence_candidates": 3638,
+  "similarity_clusters": 2152,
+  "duplicate_similarity_clusters": 221,
+  "sentences_in_duplicate_similarity_clusters": 1707,
+  "largest_similarity_cluster": 46,
+  "exact_duplicate_normalised_forms": 221,
+  "exact_redundant_candidates": 1486,
+  "near_duplicate_links": 0,
   "scripted_recurrence_definition": "an exact normalised form observed in at least 3 interviews",
-  "scripted_recurrence_clusters": 199,
+  "scripted_recurrence_clusters": 143,
   "scripted_recurrence_excluded": false,
   "deduplication_enabled": true,
-  "selected_similarity_clusters": 2000,
+  "selected_similarity_clusters": 1601,
   "sample_similarity_cluster_duplicates": 0,
-  "selected_clusters_with_alternative_duplicates": 316,
-  "duplicate_alternatives_suppressed_for_selected_clusters": 3190,
+  "selected_clusters_with_alternative_duplicates": 193,
+  "duplicate_alternatives_suppressed_for_selected_clusters": 1424,
   "deduplication_quota_relaxation_level": "interview_fixed_role_minima_only",
   "deduplication_flow_achieved_by_level": {
-    "turn_and_position_fixed": 1388,
-    "position_fixed_turns_redistributed": 1664,
-    "role_fixed_position_and_turns_redistributed": 1722,
-    "interview_fixed_role_minima_only": 2000
+    "turn_and_position_fixed": 1252,
+    "position_fixed_turns_redistributed": 1470,
+    "role_fixed_position_and_turns_redistributed": 1568,
+    "interview_fixed_role_minima_only": 1601
   },
   "interviewer_rebalancing_method": "duplicate_safe_within_interview_role_swaps_minimising_squared_imbalance",
   "interviewer_rebalancing_protected_minima": "10 for unique interviewees and both held-out roles; recurring interviewers are protected at speaker level across training interviews",
   "interviewer_counts_before_similarity_rebalancing": {
-    "3": 74,
-    "4": 247,
-    "5": 555
+    "3": 88,
+    "4": 221,
+    "5": 666
   },
   "interviewer_counts_after_similarity_rebalancing": {
-    "3": 112,
-    "4": 283,
-    "5": 454
+    "3": 102,
+    "4": 296,
+    "5": 579
   },
-  "interviewer_rebalancing_swaps": 175,
-  "interviewer_rebalancing_increases": 74,
-  "interviewer_rebalancing_decreases": 101,
-  "interviewer_imbalance_squared_before": 118718.0,
-  "interviewer_imbalance_squared_after": 58482.0,
+  "interviewer_rebalancing_swaps": 176,
+  "interviewer_rebalancing_increases": 89,
+  "interviewer_rebalancing_decreases": 87,
+  "interviewer_imbalance_squared_before": 183266.0,
+  "interviewer_imbalance_squared_after": 115084.66666666667,
   "provenance": {
     "corpus_query2_result_sha256": "cdc98aab1bf092c90c678f38cabc1c0b38983247812f87d9b97cfd1c0c99b024",
     "interviewer_mapping_result_sha256": "911c8883d3197677427acb6cd06e9629960102a97046c6aeee481b390c9e82dd",
     "query2_sha256": "d8b9bfbec28409ec351a6700957d060e49f83148ab68332bb60905d5775d4104",
     "query_mapping_sha256": "d3dedfeba070668ce60a21df0b5df4a189869b58046ae4824192af4f165a7b5e",
-    "sampling_code_sha256": "bdcad7833fa3fafb171f026590f73afc651e1127048577e6668285f924d91236",
-    "config_sha256": "e28f42622cbcdfb25aded30e90721d80be7794b2e4809fc71da5c2f34ec503a2",
+    "sampling_code_sha256": "6a1596856b9ffc6887114aed6d9193825dd8834071e16fd17fa74c3b02283673",
+    "config_sha256": "167f5bf3c90aab19a140795fab6b7affe9c22740cdfdbb8cb3dd71c81fb7282c",
     "config": {
-      "sample_size": 2000,
+      "sample_size": 1601,
       "random_seed": 42,
       "minimum_role_or_speaker_sample": 10,
       "maximum_interruption_tokens": 8,
       "maximum_sentence_tokens": 120,
-      "maximum_unpunctuated_sentence_tokens": 35,
+      "minimum_sentence_tokens": 4,
       "minimum_fragment_tokens_for_review": 4,
       "spacy_model_requested": "de_core_news_sm",
-      "near_duplicate_similarity_threshold": 0.92,
+      "near_duplicate_similarity_threshold": 1.0,
       "near_duplicate_min_tokens": 6,
       "double_annotation_fraction": 0.1,
       "number_of_position_strata": 5,
@@ -429,9 +429,9 @@
     ]
   },
   "output_files": {
-    "complete_sample": "/home/staff_homes/lehammer/Documents/work/faces-dataset-pre-study/data/neg_samples/neg_anno_sample.csv",
-    "sampling_report": "/home/staff_homes/lehammer/Documents/work/faces-dataset-pre-study/data/neg_samples/neg_anno_sampling_report.csv",
-    "sampling_summary": "/home/staff_homes/lehammer/Documents/work/faces-dataset-pre-study/data/neg_samples/neg_anno_sampling_summary.json",
-    "annotation_items_blinded_to_split_and_interview": "/home/staff_homes/lehammer/Documents/work/faces-dataset-pre-study/data/neg_samples/neg_anno_annotation_items.csv"
+    "complete_sample": "/home/leon/work/faces-dataset-pre-study/data/neg_samples/neg_anno_sample.csv",
+    "sampling_report": "/home/leon/work/faces-dataset-pre-study/data/neg_samples/neg_anno_sampling_report.csv",
+    "sampling_summary": "/home/leon/work/faces-dataset-pre-study/data/neg_samples/neg_anno_sampling_summary.json",
+    "annotation_items_blinded_to_split_and_interview": "/home/leon/work/faces-dataset-pre-study/data/neg_samples/neg_anno_annotation_items.csv"
   }
 }
