@@ -1,0 +1,85 @@
+{
+  "task": "scope",
+  "alignment": "metadata",
+  "scope_policy": "conditional on exact cue-token agreement",
+  "blocks_per_annotator": {
+    "Andy": 204,
+    "Leon": 217,
+    "Patrick": 187
+  },
+  "tokens_with_at_least_two_ratings": 3581,
+  "tokens_with_all_ratings": 0,
+  "krippendorff_alpha_nominal": 0.8069822456218865,
+  "fleiss_kappa_complete_units": null,
+  "pairwise": [
+    {
+      "annotators": [
+        "Andy",
+        "Leon"
+      ],
+      "shared_blocks": 85,
+      "unmatched_blocks": {
+        "Andy": 119,
+        "Leon": 132
+      },
+      "exact_block_agreement": 0.7529411764705882,
+      "tokens": 1441,
+      "observed_agreement": 0.9243580846634282,
+      "cohen_kappa": 0.791413739663248,
+      "krippendorff_alpha_nominal": 0.7913352315200888,
+      "positive_dice_f1": 0.8408759124087591,
+      "confusion": {
+        "O/O": 1044,
+        "O/X": 38,
+        "X/O": 71,
+        "X/X": 288
+      }
+    },
+    {
+      "annotators": [
+        "Andy",
+        "Patrick"
+      ],
+      "shared_blocks": 86,
+      "unmatched_blocks": {
+        "Andy": 118,
+        "Patrick": 101
+      },
+      "exact_block_agreement": 0.5930232558139535,
+      "tokens": 1265,
+      "observed_agreement": 0.9138339920948617,
+      "cohen_kappa": 0.790267601413376,
+      "krippendorff_alpha_nominal": 0.7893506543127329,
+      "positive_dice_f1": 0.8496551724137931,
+      "confusion": {
+        "O/O": 848,
+        "O/X": 94,
+        "X/O": 15,
+        "X/X": 308
+      }
+    },
+    {
+      "annotators": [
+        "Leon",
+        "Patrick"
+      ],
+      "shared_blocks": 83,
+      "unmatched_blocks": {
+        "Leon": 134,
+        "Patrick": 104
+      },
+      "exact_block_agreement": 0.7349397590361446,
+      "tokens": 875,
+      "observed_agreement": 0.9234285714285714,
+      "cohen_kappa": 0.8380815599408945,
+      "krippendorff_alpha_nominal": 0.8381470396086237,
+      "positive_dice_f1": 0.9001490312965723,
+      "confusion": {
+        "O/O": 506,
+        "O/X": 39,
+        "X/O": 28,
+        "X/X": 302
+      }
+    }
+  ]
+}

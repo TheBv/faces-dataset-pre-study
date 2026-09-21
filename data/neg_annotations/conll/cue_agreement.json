@@ -1,0 +1,85 @@
+{
+  "task": "cue",
+  "alignment": "metadata",
+  "scope_policy": null,
+  "blocks_per_annotator": {
+    "Andy": 924,
+    "Leon": 948,
+    "Patrick": 948
+  },
+  "tokens_with_at_least_two_ratings": 12564,
+  "tokens_with_all_ratings": 0,
+  "krippendorff_alpha_nominal": 0.8672914694352348,
+  "fleiss_kappa_complete_units": null,
+  "pairwise": [
+    {
+      "annotators": [
+        "Andy",
+        "Leon"
+      ],
+      "shared_blocks": 457,
+      "unmatched_blocks": {
+        "Andy": 467,
+        "Leon": 491
+      },
+      "exact_block_agreement": 0.962800875273523,
+      "tokens": 4250,
+      "observed_agreement": 0.9955294117647059,
+      "cohen_kappa": 0.9041153797743416,
+      "krippendorff_alpha_nominal": 0.9041252372660069,
+      "positive_dice_f1": 0.9064039408866995,
+      "confusion": {
+        "O/O": 4139,
+        "O/X": 12,
+        "X/O": 7,
+        "X/X": 92
+      }
+    },
+    {
+      "annotators": [
+        "Andy",
+        "Patrick"
+      ],
+      "shared_blocks": 467,
+      "unmatched_blocks": {
+        "Andy": 457,
+        "Patrick": 481
+      },
+      "exact_block_agreement": 0.9379014989293362,
+      "tokens": 4278,
+      "observed_agreement": 0.9929873772791024,
+      "cohen_kappa": 0.8493548811178299,
+      "krippendorff_alpha_nominal": 0.8493668300653595,
+      "positive_dice_f1": 0.8529411764705882,
+      "confusion": {
+        "O/O": 4161,
+        "O/X": 11,
+        "X/O": 19,
+        "X/X": 87
+      }
+    },
+    {
+      "annotators": [
+        "Leon",
+        "Patrick"
+      ],
+      "shared_blocks": 474,
+      "unmatched_blocks": {
+        "Leon": 474,
+        "Patrick": 474
+      },
+      "exact_block_agreement": 0.9472573839662447,
+      "tokens": 4036,
+      "observed_agreement": 0.9923191278493558,
+      "cohen_kappa": 0.8491938749927687,
+      "krippendorff_alpha_nominal": 0.8491557397458568,
+      "positive_dice_f1": 0.8530805687203792,
+      "confusion": {
+        "O/O": 3915,
+        "O/X": 3,
+        "X/O": 28,
+        "X/X": 90
+      }
+    }
+  ]
+}

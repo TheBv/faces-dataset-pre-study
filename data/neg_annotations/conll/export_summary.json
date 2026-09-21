@@ -1,0 +1,47 @@
+{
+  "database": "/home/staff_homes/lehammer/Documents/work/faces-dataset-pre-study/data/neg_annotations/annotations.sqlite",
+  "sample": "/home/staff_homes/lehammer/Documents/work/faces-dataset-pre-study/data/neg_samples/neg_anno_sample.csv",
+  "include_garbled": false,
+  "annotators": {
+    "Andy": {
+      "cue_sentences": 924,
+      "scope_groups": 204,
+      "excluded_garbled": [
+        "0ac4171a-4015-6f7e-fbb2-5128f1511731",
+        "0b45d99b-35cc-e271-68b3-d81e51a0b03e",
+        "1732ea5e-52b4-83b1-c08a-9fca675e9032",
+        "1c2f268e-4f98-adf5-3c1b-56678658460f",
+        "32a5f6e2-aa9c-a8a6-3192-fbd6bdc6734b",
+        "47560cff-cd8a-d8db-9a47-72455020d6f7",
+        "4bb75e54-a2ef-47f8-94b4-14ed8cac2a61",
+        "4c4e5e5d-4bd8-8c53-72fa-7d106564474d",
+        "60b91903-88fd-c890-6e0d-af18e8dcc4f3",
+        "75b2f5f6-ac57-f131-bbcf-32f8de76b7d1",
+        "8539ae4e-eb96-aef4-077e-592c9d71fab4",
+        "907d0c31-66c3-5164-0207-7b30b05f54e6",
+        "95997482-3d2d-1c4f-eeb5-cd45da5fff77",
+        "a27e406e-cc05-4604-47b2-e1b9e25029d0",
+        "a7aa4004-7451-6cf6-2c7f-0f60a9922b6b",
+        "ca352f2a-cb75-ce45-cdac-72718d467133",
+        "d0047f8d-7917-fa9a-e20e-1d17181be0cc",
+        "d40a0cd2-b9f8-028f-ddf7-035f0fe6a383",
+        "d4d93fbf-4f9e-6721-1491-ed6f7e9125dd",
+        "e42e22d0-916b-e6a8-b85d-3b2b8e1e7c65",
+        "e5c55530-524e-a53a-0833-1af795b4425b",
+        "ecd40aa2-a46b-00c7-cda7-a5468e8a17db",
+        "f3c303d6-809c-c5ed-2012-d3a680d1f5ce",
+        "fec6edba-1b78-ee72-9d08-64160a37957d"
+      ]
+    },
+    "Leon": {
+      "cue_sentences": 948,
+      "scope_groups": 217,
+      "excluded_garbled": []
+    },
+    "Patrick": {
+      "cue_sentences": 948,
+      "scope_groups": 187,
+      "excluded_garbled": []
+    }
+  }
+}

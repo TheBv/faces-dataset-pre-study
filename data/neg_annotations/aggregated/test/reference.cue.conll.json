@@ -1,0 +1,482 @@
+{
+  "version": 1,
+  "annotator": "reference.cue",
+  "task": "cue",
+  "sha256": "bd92cc64e5c0c67a31efa2cd0af66529dd286fd74fb65ed696898d4a93c66dd3",
+  "blocks": [
+    {
+      "sentence_id": "02836a9c-7f25-8ef8-beed-6f22a7dc675c"
+    },
+    {
+      "sentence_id": "0427ca27-601b-3204-8c86-985624e8a500"
+    },
+    {
+      "sentence_id": "04fc83dd-76a3-57f0-68be-fa11ef9a516d"
+    },
+    {
+      "sentence_id": "0510ed49-d233-a8e7-c52f-02d294452283"
+    },
+    {
+      "sentence_id": "0640ea4d-1408-e911-03ad-73829c433365"
+    },
+    {
+      "sentence_id": "09e1f1b4-80d3-9e4a-5824-1e275f5aba75"
+    },
+    {
+      "sentence_id": "0a1a79f5-f6b8-d364-3ac5-8066e63cda67"
+    },
+    {
+      "sentence_id": "0a3a3d9a-c46b-23ed-2d8d-3e6381386a5d"
+    },
+    {
+      "sentence_id": "0ca1d708-0d71-d1a0-90d7-e59fbd3c0250"
+    },
+    {
+      "sentence_id": "0cc8463f-41c6-18aa-fbcb-402a2b51dd99"
+    },
+    {
+      "sentence_id": "0d7b9b1a-0f38-66bc-b2ca-99cbe28aa92d"
+    },
+    {
+      "sentence_id": "0de6b789-28b7-3c55-2cd1-308dfefafa1c"
+    },
+    {
+      "sentence_id": "0ed062bd-0699-4bf7-5f42-4236523052c2"
+    },
+    {
+      "sentence_id": "0f1b751d-d7f3-eaa7-747f-2ac485f782e6"
+    },
+    {
+      "sentence_id": "14bcc707-e435-fd41-2620-8a4aaa7e18f0"
+    },
+    {
+      "sentence_id": "16dad6a4-05f3-23fd-4cf3-800252e16f67"
+    },
+    {
+      "sentence_id": "1732ea5e-52b4-83b1-c08a-9fca675e9032"
+    },
+    {
+      "sentence_id": "1b1027c0-4b35-cee4-c27f-e8b758733749"
+    },
+    {
+      "sentence_id": "1bae1b77-cd09-ad8d-710b-2e6219b52d2b"
+    },
+    {
+      "sentence_id": "217d9bfa-6f55-2cd7-4527-14b61a74f8aa"
+    },
+    {
+      "sentence_id": "227fc091-2159-b8ae-420f-4c13c56265a4"
+    },
+    {
+      "sentence_id": "2330e06a-147a-bd32-554d-3f69415ec671"
+    },
+    {
+      "sentence_id": "243b2592-d114-5dab-b741-1fc35af77cc4"
+    },
+    {
+      "sentence_id": "245354cb-64c3-3b53-479d-65ce881da0bf"
+    },
+    {
+      "sentence_id": "24fa8a46-200d-a48e-1ed1-5f15310566ff"
+    },
+    {
+      "sentence_id": "26dc9bc0-eb5f-280b-f614-4df79a1bac42"
+    },
+    {
+      "sentence_id": "2a6f6d6a-86c8-2649-1582-edf2c1bb005f"
+    },
+    {
+      "sentence_id": "2aaf8617-3d99-f34f-1096-e23a20d2aa6a"
+    },
+    {
+      "sentence_id": "2b9cf3e2-a2fd-fb8f-1d36-96fb5950d0d6"
+    },
+    {
+      "sentence_id": "2dd328dd-6509-7593-6412-c944b2832c50"
+    },
+    {
+      "sentence_id": "2ec9b95a-a69c-be77-9067-983fb7ef8680"
+    },
+    {
+      "sentence_id": "312eb4cd-c910-50fe-b9a3-8ac95f32808f"
+    },
+    {
+      "sentence_id": "3158e64c-1f85-d7ff-a9f7-498cd7b2bcaf"
+    },
+    {
+      "sentence_id": "349cda9b-b3cb-d3ac-d6d6-58fa1b8a7d1f"
+    },
+    {
+      "sentence_id": "35e6a335-8d33-34e0-f8c7-00fedc99538f"
+    },
+    {
+      "sentence_id": "368ff062-fcc4-b800-50f2-58565fcadc55"
+    },
+    {
+      "sentence_id": "392dfad4-db85-8d17-ff0b-5c359db0e323"
+    },
+    {
+      "sentence_id": "3aa4c99a-396a-b6a2-b214-fd3d24b65bf1"
+    },
+    {
+      "sentence_id": "3b9a3e94-8f83-05c0-bc9a-9341d6684ce1"
+    },
+    {
+      "sentence_id": "3c3d7926-f326-49bb-61a3-acbce39d75ae"
+    },
+    {
+      "sentence_id": "3f9c2b5a-54a5-2bd1-2b51-5c3fb2727b59"
+    },
+    {
+      "sentence_id": "3fa54b92-db4f-e9f7-df4f-5c89b60613be"
+    },
+    {
+      "sentence_id": "3fcead8a-3c94-559e-3e69-b4fad95b5acc"
+    },
+    {
+      "sentence_id": "43da117d-5686-e8b3-8887-dd640e970f57"
+    },
+    {
+      "sentence_id": "44a8acb5-da35-2b68-b366-f7f213076f07"
+    },
+    {
+      "sentence_id": "44c2193c-f700-a9ef-8992-6d6576d639c6"
+    },
+    {
+      "sentence_id": "44d5ef93-7e55-d314-5529-a5942f60293c"
+    },
+    {
+      "sentence_id": "47b9a56e-77cb-c739-b5fb-44f613bc24e3"
+    },
+    {
+      "sentence_id": "47c4ee35-f863-f5eb-5f48-bbd93927cc70"
+    },
+    {
+      "sentence_id": "4831e02b-1284-e16e-d054-2824bc955fda"
+    },
+    {
+      "sentence_id": "4864ac89-aa1a-d46b-4958-4ee97bcbc559"
+    },
+    {
+      "sentence_id": "49b2bb34-55e5-8727-ee35-cb9fbc20cf70"
+    },
+    {
+      "sentence_id": "4a24a348-7cc8-310e-f328-bd8958f2aa73"
+    },
+    {
+      "sentence_id": "4b461acb-9005-1a0c-6428-1cd8c04d3e6c"
+    },
+    {
+      "sentence_id": "4eca3f27-f82d-3c88-e618-31897fb68cf3"
+    },
+    {
+      "sentence_id": "4f411c79-0fcf-110b-e8b2-c2cd3f5dd133"
+    },
+    {
+      "sentence_id": "51f0ad3c-e9bb-bc51-6476-a2b9493562de"
+    },
+    {
+      "sentence_id": "5207ac6d-0317-e20f-24cb-258fc5ec254e"
+    },
+    {
+      "sentence_id": "52307ef3-f97d-c165-5e4d-66cf60238494"
+    },
+    {
+      "sentence_id": "5231cc93-8cbf-f5fa-a194-b13dc3f3b367"
+    },
+    {
+      "sentence_id": "52eaaa86-6363-6211-ca3f-2d78bf5953f0"
+    },
+    {
+      "sentence_id": "5364566c-0bcb-4024-bfc7-c6641f0208dd"
+    },
+    {
+      "sentence_id": "57bdc147-06b4-909c-b860-fe95ae387ef5"
+    },
+    {
+      "sentence_id": "57f3b6a2-abe3-6852-5191-636b4c0cd809"
+    },
+    {
+      "sentence_id": "586921e5-2a70-adcd-8c83-4f97b8a59cff"
+    },
+    {
+      "sentence_id": "59e13449-4ed8-0cc4-6b9f-e875d424aa77"
+    },
+    {
+      "sentence_id": "59eae408-aa6f-6cc7-7604-970f083821fe"
+    },
+    {
+      "sentence_id": "5d2d4d3e-6495-e96f-e01b-998d7a0905b0"
+    },
+    {
+      "sentence_id": "5d3710bd-7f9d-51f5-1036-48993def13e4"
+    },
+    {
+      "sentence_id": "5d91c3ed-ca04-c5a1-f7f6-824cf5889f37"
+    },
+    {
+      "sentence_id": "5fe015d2-8827-9a38-e1e0-24711fc48b9c"
+    },
+    {
+      "sentence_id": "60b91903-88fd-c890-6e0d-af18e8dcc4f3"
+    },
+    {
+      "sentence_id": "61956884-ebee-1a5d-7fd3-fa09df82fdfb"
+    },
+    {
+      "sentence_id": "65adb9fc-8411-6fec-eb2a-5bb68459944d"
+    },
+    {
+      "sentence_id": "6b0edc08-1a44-9a4b-3b8e-232a888e15fd"
+    },
+    {
+      "sentence_id": "6f45ecef-b3f3-1d3a-183a-2e562e8b4046"
+    },
+    {
+      "sentence_id": "7389064b-ef10-ebf6-a0ec-267af1d62394"
+    },
+    {
+      "sentence_id": "7396460a-5c9b-d6a9-422e-790a8a88772d"
+    },
+    {
+      "sentence_id": "78e935b5-2d05-e930-129c-998bbbbf3ae8"
+    },
+    {
+      "sentence_id": "7a2c128b-0a87-0f48-3729-c5b097fa7a64"
+    },
+    {
+      "sentence_id": "7e96e216-5fd3-d9d3-55fd-8217e01e5532"
+    },
+    {
+      "sentence_id": "8003d9aa-7d31-ee4b-8cd2-bf4ede13a077"
+    },
+    {
+      "sentence_id": "81dc7835-5b91-36c4-ab70-bd553f1a8fae"
+    },
+    {
+      "sentence_id": "86457bd8-1af8-f6e9-5980-078809893d16"
+    },
+    {
+      "sentence_id": "86c76905-20b6-58a5-1596-5f8a83020b9a"
+    },
+    {
+      "sentence_id": "877fb829-24f9-45e8-559e-ebdf783ec5e2"
+    },
+    {
+      "sentence_id": "889aeebe-ebeb-fbde-f58d-1bafef783aa2"
+    },
+    {
+      "sentence_id": "88c9a337-58b8-dd88-d7d6-3f1b747467ff"
+    },
+    {
+      "sentence_id": "8a5661ab-a5cb-1347-9172-71ca40970fda"
+    },
+    {
+      "sentence_id": "8b92d59b-d5a6-9df5-4e2a-b1e9a89e547d"
+    },
+    {
+      "sentence_id": "8d62b9f5-b9fc-1c7e-eae6-8f3aebba9aba"
+    },
+    {
+      "sentence_id": "8ff84926-13dc-461c-8bb0-0dd9b77a88a8"
+    },
+    {
+      "sentence_id": "90ea7530-c65a-50ef-8c80-656077f19c02"
+    },
+    {
+      "sentence_id": "964aa516-000b-9a9d-312a-584cfd080483"
+    },
+    {
+      "sentence_id": "a1483289-61d3-4c44-d883-ffc1094f44dc"
+    },
+    {
+      "sentence_id": "a23dc721-92f4-0acc-d1c5-2a4e02852e8f"
+    },
+    {
+      "sentence_id": "a402bf21-57a6-4735-343e-5f07ee3704c3"
+    },
+    {
+      "sentence_id": "a48abc6d-4191-4c57-6638-8cf6d33328d0"
+    },
+    {
+      "sentence_id": "a6e0fc2d-50ee-270b-2dab-e32d9491830f"
+    },
+    {
+      "sentence_id": "a839f9e1-0361-2872-b95d-2c00ef8b9f57"
+    },
+    {
+      "sentence_id": "ace44e88-76c8-6ac0-003b-f52daf756400"
+    },
+    {
+      "sentence_id": "b0cdba63-1fbf-84aa-9a9c-7a3537272c4d"
+    },
+    {
+      "sentence_id": "b15bf2b9-649b-af5b-865e-54f7c170e39c"
+    },
+    {
+      "sentence_id": "b243ed80-8f8f-bb49-b952-d5fe23bfc5a6"
+    },
+    {
+      "sentence_id": "b2f97fa5-55c6-bba4-cfd5-f5067ee2ad48"
+    },
+    {
+      "sentence_id": "b36ee437-06ef-5dde-6fef-bac6075e174d"
+    },
+    {
+      "sentence_id": "b3bd4e8a-0f35-03f5-0da9-08ba6ea35e13"
+    },
+    {
+      "sentence_id": "b4b822da-4255-5732-8fae-9093f7f81e41"
+    },
+    {
+      "sentence_id": "b51c7385-3674-5326-a4f2-e4daf0b805df"
+    },
+    {
+      "sentence_id": "b8e411b5-b793-1ca6-a559-9cff09e280fe"
+    },
+    {
+      "sentence_id": "b9e13c17-ee49-f6bf-9fa8-4dd289435c79"
+    },
+    {
+      "sentence_id": "bae6eb62-484e-24fc-3ccd-df22e2a249f0"
+    },
+    {
+      "sentence_id": "bae8200b-bf13-cd07-c891-d26e82f91e06"
+    },
+    {
+      "sentence_id": "bb51418b-f27a-90f2-9ed8-e71fdf685537"
+    },
+    {
+      "sentence_id": "bb684e9f-44ec-a8a0-7bf0-f8e59995bc5d"
+    },
+    {
+      "sentence_id": "bdd12f00-ed0f-9255-3308-9a102843f455"
+    },
+    {
+      "sentence_id": "bf3c4d79-485a-2313-857d-58a3e0512d60"
+    },
+    {
+      "sentence_id": "c03d6ca3-d52c-4619-b031-9cbb87a3f501"
+    },
+    {
+      "sentence_id": "c3776e12-b978-16de-8987-233866daabcb"
+    },
+    {
+      "sentence_id": "c3ebbf1a-bcdd-1241-010b-7a01ad2afb65"
+    },
+    {
+      "sentence_id": "c562c68e-bfdb-0015-5a53-13a4bdd44bb7"
+    },
+    {
+      "sentence_id": "c5afa178-9bd0-ee62-ad22-c4acc4276b1c"
+    },
+    {
+      "sentence_id": "c64e4559-3d2a-1cd8-f274-9b1889c3029b"
+    },
+    {
+      "sentence_id": "c8f53fbd-10e7-ba4e-4929-89427f087e2d"
+    },
+    {
+      "sentence_id": "cdaed335-bbf2-b35e-121c-0669e1ea5bd9"
+    },
+    {
+      "sentence_id": "cebdd1e7-d4f2-bffd-9d25-90881a7fab84"
+    },
+    {
+      "sentence_id": "d03b1f61-1bbe-f684-2a91-a196d1b2f3af"
+    },
+    {
+      "sentence_id": "d4dc2ea5-08c8-dffd-9a72-1531701bcc15"
+    },
+    {
+      "sentence_id": "d5b9077f-5d1b-912e-3d13-672c5277bc10"
+    },
+    {
+      "sentence_id": "d703db85-a307-3199-8f4a-9a992652f4f4"
+    },
+    {
+      "sentence_id": "d7d99dd3-7c9c-4d1f-95f0-cec01dcdd584"
+    },
+    {
+      "sentence_id": "dd5b9915-74a9-296b-e89b-d50ac6cc4c78"
+    },
+    {
+      "sentence_id": "e05c7fb0-c157-8f74-f052-943e30387fc6"
+    },
+    {
+      "sentence_id": "e1ed7641-44b2-dba7-0ef9-e8e6054841de"
+    },
+    {
+      "sentence_id": "e5f919aa-ddf7-20b0-ed10-0892a881ad04"
+    },
+    {
+      "sentence_id": "e75349df-9336-d4cd-52fe-d14ff0424258"
+    },
+    {
+      "sentence_id": "e762ba8a-1bb2-77b5-1da5-00286c63759c"
+    },
+    {
+      "sentence_id": "e79fc0b0-1d77-7079-1ac5-9ffd155e4880"
+    },
+    {
+      "sentence_id": "e7d6fadd-76eb-3040-ff94-bc56d5bd342a"
+    },
+    {
+      "sentence_id": "e90ebc4d-da79-e68f-b424-f815edc173f5"
+    },
+    {
+      "sentence_id": "e960a150-2e60-25ee-e80e-3c46d4353cd2"
+    },
+    {
+      "sentence_id": "ecbef433-d6c4-cf56-3a08-c663fa02ec35"
+    },
+    {
+      "sentence_id": "ef0c8bdc-e012-b8cb-650b-713d4abf8152"
+    },
+    {
+      "sentence_id": "eff812b6-57e2-f63d-96ea-719bfbf685ce"
+    },
+    {
+      "sentence_id": "f154c1d7-6531-7897-49f5-fe3674d0a0be"
+    },
+    {
+      "sentence_id": "f16ddd54-1b0a-8ffd-8908-95406a417e6e"
+    },
+    {
+      "sentence_id": "f23f8ea6-2c28-6482-835b-1a9a1f497d61"
+    },
+    {
+      "sentence_id": "f3c303d6-809c-c5ed-2012-d3a680d1f5ce"
+    },
+    {
+      "sentence_id": "f4d687e2-856f-a73d-ada7-2d5d9d46483c"
+    },
+    {
+      "sentence_id": "f51ad721-bb77-d693-f36c-3d81f2323e33"
+    },
+    {
+      "sentence_id": "f683073e-f159-66b2-b1b0-a32925cefa4f"
+    },
+    {
+      "sentence_id": "f7bca1ff-57e0-2bc3-ed0e-3052b197e540"
+    },
+    {
+      "sentence_id": "f835518b-3c40-53f0-2c5c-267138805c1a"
+    },
+    {
+      "sentence_id": "fb52383a-5f31-a92b-6441-fdb9a5a45ea1"
+    },
+    {
+      "sentence_id": "fcd7f93c-fc47-04fe-3c51-4f858d0bfab1"
+    },
+    {
+      "sentence_id": "fce60ca1-4f82-4c44-b875-3bfc8c334391"
+    },
+    {
+      "sentence_id": "fe13cf4c-15aa-7190-ae31-c98c364affcc"
+    },
+    {
+      "sentence_id": "fe94fd50-8a10-34f8-9fb2-40553aea3d33"
+    }
+  ]
+}
