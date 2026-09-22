@@ -1,0 +1,2068 @@
+# columns: token, gold cue, predicted cue
+
+# sentence_id = 02836a9c-7f25-8ef8-beed-6f22a7dc675c
+Kannst	O	O
+du	O	O
+mich	O	O
+hören?	O	O
+
+# sentence_id = 0427ca27-601b-3204-8c86-985624e8a500
+Ich	O	O
+weiß	X	O
+nicht,	X	X
+ob	O	O
+ich	O	O
+bei	O	O
+der	O	O
+Frage	O	O
+mit	O	O
+der	O	O
+virtuellen	O	O
+Welt	O	O
+richtig	O	O
+die,	O	O
+ob	O	O
+ich	O	O
+die	O	O
+richtig	O	O
+verstanden	O	O
+habe.	O	O
+
+# sentence_id = 04fc83dd-76a3-57f0-68be-fa11ef9a516d
+Und	O	O
+Reue.	O	O
+
+# sentence_id = 0510ed49-d233-a8e7-c52f-02d294452283
+Bei	O	O
+den	O	O
+folgenden	O	O
+Aussagen	O	O
+ändern	O	O
+sich	O	O
+nun	O	O
+die	O	O
+Antwortkategorien.	O	O
+
+# sentence_id = 0640ea4d-1408-e911-03ad-73829c433365
+Kleinen	O	O
+Moment.	O	O
+
+# sentence_id = 09e1f1b4-80d3-9e4a-5824-1e275f5aba75
+Dazu	O	O
+zählt	O	O
+auch	O	O
+eine	O	O
+Promotion	O	O
+oder	O	O
+eine	O	O
+Habilitation	O	O
+möglicherweise.	O	O
+
+# sentence_id = 0a1a79f5-f6b8-d364-3ac5-8066e63cda67
+Hier	O	O
+können	O	O
+Sie	O	O
+sich	O	O
+selber	O	O
+sehen	O	O
+zum	O	O
+einen,	O	O
+wie	O	O
+zum	O	O
+Beispiel	O	O
+in	O	O
+einem	O	O
+Zoom	O	O
+Call,	O	O
+später	O	O
+sehen	O	O
+Sie	O	O
+dort	O	O
+auch	O	O
+die	O	O
+Antwortkategorien,	O	O
+die	O	O
+Sie	O	O
+leichter	O	O
+durch	O	O
+das	O	O
+Interview	O	O
+führen	O	O
+sollen.	O	O
+
+# sentence_id = 0a3a3d9a-c46b-23ed-2d8d-3e6381386a5d
+Deshalb	O	O
+war	O	O
+es	O	O
+nicht	X	X
+so	O	O
+der	O	O
+klassische,	O	O
+wir	O	O
+hocken	O	O
+uns	O	O
+jetzt	O	O
+mal	O	O
+nach	O	O
+der	O	O
+Schule	O	O
+hin	O	O
+und	O	O
+machen	O	O
+Hausaufgaben	O	O
+-Media	O	O
+oder	O	O
+wir	O	O
+motivieren	O	O
+dich	O	O
+irgendwie,	O	O
+Schulzeug	O	O
+zu	O	O
+machen.	O	O
+
+# sentence_id = 0ca1d708-0d71-d1a0-90d7-e59fbd3c0250
+Hi,	O	O
+ich	O	O
+bin's	O	O
+noch.	O	O
+
+# sentence_id = 0cc8463f-41c6-18aa-fbcb-402a2b51dd99
+Gut,	O	O
+dann	O	O
+Ciao!	O	O
+
+# sentence_id = 0d7b9b1a-0f38-66bc-b2ca-99cbe28aa92d
+Bitte	O	O
+schätzen	O	O
+Sie	O	O
+Ihren	O	O
+derzeitigen	O	O
+monatlichen	O	O
+Gewinn	O	O
+nach	O	O
+Abzug	O	O
+der	O	O
+Steuern	O	O
+und	O	O
+Sozialversicherungsbeiträge.	O	O
+
+# sentence_id = 0de6b789-28b7-3c55-2cd1-308dfefafa1c
+Da	O	O
+würde	O	O
+ich	O	O
+drei	O	O
+sagen.	O	O
+
+# sentence_id = 0ed062bd-0699-4bf7-5f42-4236523052c2
+Auch	O	O
+drei.	O	O
+
+# sentence_id = 0f1b751d-d7f3-eaa7-747f-2ac485f782e6
+Okay,	O	O
+mhm.	O	O
+
+# sentence_id = 14bcc707-e435-fd41-2620-8a4aaa7e18f0
+So,	O	O
+dann,	O	O
+okay,	O	O
+so.	O	O
+
+# sentence_id = 16dad6a4-05f3-23fd-4cf3-800252e16f67
+Dass	O	O
+da	O	O
+das	O	O
+mehr	O	O
+gefördert	O	O
+wird,	O	O
+stattdessen,	X	O
+wenn	O	O
+du	O	O
+dann	O	O
+halt,	O	O
+also	O	O
+dass	O	O
+du	O	O
+nicht	X	X
+nur,	O	O
+weil	O	O
+du	O	O
+jetzt	O	O
+bei	O	O
+mir	O	O
+warst,	O	O
+weil	O	O
+ich	O	O
+war	O	O
+schlecht	O	O
+in	O	O
+Mathe	O	O
+und	O	O
+Physik,	O	O
+dass	O	O
+ich	O	O
+deshalb	O	O
+dann	O	O
+bestraft	O	O
+werde,	O	O
+weil	O	O
+ich	O	O
+das	O	O
+halt	O	O
+einfach	O	O
+nicht	X	X
+checke,	O	O
+so,	O	O
+und	O	O
+dafür	O	O
+in	O	O
+anderen	O	O
+Fächern	O	O
+halt	O	O
+gut	O	O
+war,	O	O
+und	O	O
+dass	O	O
+da	O	O
+vielleicht	O	O
+ein	O	O
+bisschen	O	O
+mehr	O	O
+auf	O	O
+individuelle	O	O
+Interessen	O	O
+und	O	O
+mehr	O	O
+Kompetenzen	O	O
+gesetzt	O	O
+wird,	O	O
+ja,	O	O
+werden	O	O
+würde,	O	O
+genau.	O	O
+
+# sentence_id = 1732ea5e-52b4-83b1-c08a-9fca675e9032
+Stunden,	O	O
+also	O	O
+40	O	O
+im	O	O
+Monat	O	O
+dann	O	O
+vertraglich.	O	O
+
+# sentence_id = 1b1027c0-4b35-cee4-c27f-e8b758733749
+Es	O	O
+ist	O	O
+schwer,	O	O
+das	O	O
+zu	O	O
+sagen,	O	O
+weil	O	O
+es	O	O
+genau	O	O
+darauf	O	O
+handelt,	O	O
+weshalb	O	O
+mich	O	O
+die	O	O
+Themen	O	O
+interessieren.	O	O
+
+# sentence_id = 1bae1b77-cd09-ad8d-710b-2e6219b52d2b
+Äh,	O	O
+sch	O	O
+eigentlich	O	O
+sch.	O	O
+
+# sentence_id = 217d9bfa-6f55-2cd7-4527-14b61a74f8aa
+Dank	O	O
+für's	O	O
+Zuschauen.	O	O
+
+# sentence_id = 227fc091-2159-b8ae-420f-4c13c56265a4
+Manchmal	O	O
+kann	O	O
+man	O	O
+die	O	O
+Brille	O	O
+auch	O	O
+einfach	O	O
+ein	O	O
+bisschen	O	O
+hoch	O	O
+und	O	O
+runter	O	O
+schieben,	O	O
+das	O	O
+macht	O	O
+auch	O	O
+einen	O	O
+riesen	O	O
+Unterschied.	O	O
+
+# sentence_id = 2330e06a-147a-bd32-554d-3f69415ec671
+Manche	O	O
+Paare	O	O
+haben	O	O
+ja	O	O
+unterschiedliche	O	O
+Vorstellungen,	O	O
+zum	O	O
+Beispiel	O	O
+über	O	O
+die	O	O
+Gestaltung	O	O
+der	O	O
+Freizeit	O	O
+oder	O	O
+die	O	O
+Aufteilung	O	O
+[UH]	O	O
+der	O	O
+Arbeiten	O	O
+zwischen	O	O
+den	O	O
+Partnern	O	O
+oder	O	O
+über	O	O
+finanzielle	O	O
+Themen.	O	O
+
+# sentence_id = 243b2592-d114-5dab-b741-1fc35af77cc4
+Genau,	O	O
+das	O	O
+war	O	O
+die	O	O
+Frage	O	O
+und	O	O
+Entschuldigen	O	O
+Sie,	O	O
+genau.	O	O
+
+# sentence_id = 245354cb-64c3-3b53-479d-65ce881da0bf
+Guten	O	O
+Tag,	O	O
+mein	O	O
+Name	O	O
+ist	O	O
+Doris	O	O
+Stingel.	O	O
+
+# sentence_id = 24fa8a46-200d-a48e-1ed1-5f15310566ff
+Ich	O	O
+muss	O	O
+noch	O	O
+mal	O	O
+den	O	O
+Code	O	O
+eingeben.	O	O
+
+# sentence_id = 26dc9bc0-eb5f-280b-f614-4df79a1bac42
+Wunderbar,	O	O
+guten	O	O
+Tag.	O	O
+
+# sentence_id = 2a6f6d6a-86c8-2649-1582-edf2c1bb005f
+Das	O	O
+heißt,	O	O
+ich	O	O
+geh	O	O
+jetzt	O	O
+einmal	O	O
+[UH].	O	O
+
+# sentence_id = 2aaf8617-3d99-f34f-1096-e23a20d2aa6a
+Ähm,	O	O
+Sex?	O	O
+
+# sentence_id = 2b9cf3e2-a2fd-fb8f-1d36-96fb5950d0d6
+Vielen	O	O
+Dank	O	O
+für	O	O
+Ihre	O	O
+Aufmerksamkeit	O	O
+und	O	O
+wir	O	O
+sehen	O	O
+uns	O	O
+im	O	O
+nächsten	O	O
+Video	O	O
+wieder.	O	O
+
+# sentence_id = 2dd328dd-6509-7593-6412-c944b2832c50
+Jetzt	O	O
+sollte	O	O
+es	O	O
+klappen.	O	O
+
+# sentence_id = 2ec9b95a-a69c-be77-9067-983fb7ef8680
+Die	O	O
+Höhe	O	O
+passt	O	O
+natürlich	O	O
+wieder	O	O
+absolut	O	O
+nicht.	X	X
+
+# sentence_id = 312eb4cd-c910-50fe-b9a3-8ac95f32808f
+Und	O	O
+der	O	O
+meint,	O	O
+er	O	O
+hat	O	O
+genau	O	O
+das	O	O
+jeweils	O	O
+erlebt.	O	O
+
+# sentence_id = 3158e64c-1f85-d7ff-a9f7-498cd7b2bcaf
+Ich	O	O
+bin	O	O
+ja	O	O
+eher	O	O
+in	O	O
+der	O	O
+Geisteswissenschaft	O	O
+beheimatet,	O	O
+von	O	O
+daher	O	O
+würde	O	O
+ich	O	O
+gerne	O	O
+irgendwas	O	O
+Kulturschaffendes	O	O
+machen,	O	O
+also	O	O
+sei	O	O
+es	O	O
+Verlagswesen	O	O
+oder	O	O
+auch	O	O
+für	O	O
+Kultursender	O	O
+Arte,	O	O
+Deutschlandfunk,	O	O
+solche	O	O
+Sachen	O	O
+würde	O	O
+ich	O	O
+mir	O	O
+gut	O	O
+vorstellen	O	O
+und	O	O
+viel	O	O
+Spaß	O	O
+haben.	O	O
+
+# sentence_id = 349cda9b-b3cb-d3ac-d6d6-58fa1b8a7d1f
+Ist	O	O
+er	O	O
+noch	O	O
+im	O	O
+Raum	O	O
+oder	O	O
+nebenan?	O	O
+
+# sentence_id = 35e6a335-8d33-34e0-f8c7-00fedc99538f
+Eigentlich	O	O
+schon,	O	O
+also	O	O
+ich	O	O
+würde	O	O
+völlig	O	O
+zusagen,	O	O
+ja.	O	O
+
+# sentence_id = 368ff062-fcc4-b800-50f2-58565fcadc55
+Ähm,	O	O
+ziemlich	O	O
+zutrifft.	O	O
+
+# sentence_id = 392dfad4-db85-8d17-ff0b-5c359db0e323
+Ich	O	O
+würde	O	O
+sagen,	O	O
+wenn	O	O
+ich	O	O
+es	O	O
+so	O	O
+im	O	O
+Schnitt	O	O
+betrachte,	O	O
+würde	O	O
+ich	O	O
+sagen,	O	O
+vielleicht	O	O
+eine	O	O
+Stunde	O	O
+am	O	O
+Tag,	O	O
+je	O	O
+nachdem.	O	O
+
+# sentence_id = 3aa4c99a-396a-b6a2-b214-fd3d24b65bf1
+Ja,	O	O
+das	O	O
+verdient	O	O
+Das	O	O
+ist	O	O
+schwierig	O	O
+Würde	O	O
+ich	O	O
+sagen,	O	O
+trifft	O	O
+eher	O	O
+zu.	O	O
+
+# sentence_id = 3b9a3e94-8f83-05c0-bc9a-9341d6684ce1
+Ja,	O	O
+dann	O	O
+machen	O	O
+wir	O	O
+mal	O	O
+selten.	X	X
+
+# sentence_id = 3c3d7926-f326-49bb-61a3-acbce39d75ae
+Ich	O	O
+übergebe	O	O
+gleich,	O	O
+ach,	O	O
+ich	O	O
+weiß	O	O
+noch	O	O
+gar	O	O
+nicht,	X	X
+ob	O	O
+sie	O	O
+alles	O	O
+unterschrieben	O	O
+hat.	O	O
+
+# sentence_id = 3f9c2b5a-54a5-2bd1-2b51-5c3fb2727b59
+Auf	O	O
+die	O	O
+Reihe!	O	O
+
+# sentence_id = 3fa54b92-db4f-e9f7-df4f-5c89b60613be
+Für	O	O
+ein	O	O
+spezielles	O	O
+Gebiet	O	O
+oder	O	O
+ganz	O	O
+allgemein?	O	O
+
+# sentence_id = 3fcead8a-3c94-559e-3e69-b4fad95b5acc
+Was	O	O
+haben	O	O
+wir	O	O
+uns	O	O
+umgefahren	O	O
+im	O	O
+Büro	O	O
+hier?	O	O
+
+# sentence_id = 43da117d-5686-e8b3-8887-dd640e970f57
+Nerst	O	O
+nebenan,	O	O
+dann	O	O
+hole	O	O
+ich	O	O
+ihn	O	O
+kurz.	O	O
+
+# sentence_id = 44a8acb5-da35-2b68-b366-f7f213076f07
+Ein	O	O
+Studium	O	O
+oder	O	O
+eine	O	O
+Ausbildung?	O	O
+
+# sentence_id = 44c2193c-f700-a9ef-8992-6d6576d639c6
+Ja,	O	O
+okay,	O	O
+danke	O	O
+schön.	O	O
+
+# sentence_id = 44d5ef93-7e55-d314-5529-a5942f60293c
+Ja,	O	O
+also	O	O
+da	O	O
+wo	O	O
+ich	O	O
+gerade	O	O
+bin,	O	O
+natürlich	O	O
+die	O	O
+Sparverarbeitung.	O	O
+
+# sentence_id = 47b9a56e-77cb-c739-b5fb-44f613bc24e3
+Würde	O	O
+ich	O	O
+sagen,	O	O
+trifft	O	O
+eher	O	O
+zu.	O	O
+
+# sentence_id = 47c4ee35-f863-f5eb-5f48-bbd93927cc70
+Dazu	O	O
+zählt	O	O
+unter	O	O
+anderem	O	O
+auch	O	O
+eine	O	O
+Promotion	O	O
+oder	O	O
+Habilitation.	O	O
+
+# sentence_id = 4831e02b-1284-e16e-d054-2824bc955fda
+Wie	O	O
+ist	O	O
+das	O	O
+denn	O	O
+bei	O	O
+Ihnen?	O	O
+
+# sentence_id = 4864ac89-aa1a-d46b-4958-4ee97bcbc559
+Okay,	O	O
+jetzt	O	O
+ist	O	O
+es	O	O
+gerade	O	O
+noch	O	O
+ein	O	O
+bisschen	O	O
+unscharf.	X	X
+
+# sentence_id = 49b2bb34-55e5-8727-ee35-cb9fbc20cf70
+Nee,	X	X
+ich	O	O
+bin	O	O
+soweit,	O	O
+können	O	O
+weitermachen.	O	O
+
+# sentence_id = 4a24a348-7cc8-310e-f328-bd8958f2aa73
+Ja,	O	O
+und	O	O
+bei	O	O
+manchen	O	O
+Paaren	O	O
+sind	O	O
+da	O	O
+irgendwie	O	O
+unterschiedliche	O	O
+Vorstellungen,	O	O
+so	O	O
+in	O	O
+der	O	O
+Gestaltung	O	O
+der	O	O
+Freizeit,	O	O
+Aufteilung	O	O
+von	O	O
+Arbeiten	O	O
+zwischen	O	O
+den	O	O
+Partnern	O	O
+oder	O	O
+finanzielle	O	O
+Themen.	O	O
+
+# sentence_id = 4b461acb-9005-1a0c-6428-1cd8c04d3e6c
+Ähm,	O	O
+trifft	O	O
+gar	O	O
+nicht	X	X
+zu.	O	O
+
+# sentence_id = 4eca3f27-f82d-3c88-e618-31897fb68cf3
+Das	O	O
+ist	O	O
+eine	O	O
+ziemlich	O	O
+große	O	O
+Frage.	O	O
+
+# sentence_id = 4f411c79-0fcf-110b-e8b2-c2cd3f5dd133
+Ja,	O	O
+danke	O	O
+schön	O	O
+für	O	O
+Ihre	O	O
+Offenheit.	O	O
+
+# sentence_id = 51f0ad3c-e9bb-bc51-6476-a2b9493562de
+Sie	O	O
+sehen	O	O
+ja	O	O
+auch	O	O
+wieder	O	O
+die	O	O
+Skala	O	O
+vor	O	O
+sich.	O	O
+
+# sentence_id = 5207ac6d-0317-e20f-24cb-258fc5ec254e
+Für	O	O
+das	O	O
+Livvy	O	O
+für	O	O
+welche	O	O
+Aufgabe?	O	O
+
+# sentence_id = 52307ef3-f97d-c165-5e4d-66cf60238494
+Okay,	O	O
+dann	O	O
+habe	O	O
+ich	O	O
+[UH]	O	O
+noch	O	O
+eine	O	O
+Frage,	O	O
+haben	O	O
+Sie	O	O
+in	O	O
+den	O	O
+letzten	O	O
+12	O	O
+Monaten	O	O
+Lernprogramme	O	O
+am	O	O
+Computer,	O	O
+Lernangebote	O	O
+im	O	O
+Internet	O	O
+oder	O	O
+Apps	O	O
+genutzt,	O	O
+um	O	O
+beruflich	O	O
+oder	O	O
+privat	O	O
+hinzuzulernen?	O	O
+
+# sentence_id = 5231cc93-8cbf-f5fa-a194-b13dc3f3b367
+Da	O	O
+würde	O	O
+ich	O	O
+sagen,	O	O
+dass	O	O
+es	O	O
+gar	O	O
+nicht	X	X
+zutrifft.	O	O
+
+# sentence_id = 52eaaa86-6363-6211-ca3f-2d78bf5953f0
+Ich	O	O
+erinnere	O	O
+mich	O	O
+nicht.	X	X
+
+# sentence_id = 5364566c-0bcb-4024-bfc7-c6641f0208dd
+Ich	O	O
+habe	O	O
+es	O	O
+nicht	X	X
+verstanden.	O	O
+
+# sentence_id = 57bdc147-06b4-909c-b860-fe95ae387ef5
+Bitte	O	O
+sagen	O	O
+Sie	O	O
+mir	O	O
+bei	O	O
+jeder	O	O
+dieser	O	O
+Aussagen,	O	O
+die	O	O
+ich	O	O
+vorlese,	O	O
+ob	O	O
+diese	O	O
+auf	O	O
+Sie	O	O
+gar	O	O
+nicht	X	X
+zutrifft,	O	O
+eher	O	O
+nicht	X	X
+zutrifft,	O	O
+eher	O	O
+zutrifft	O	O
+oder	O	O
+völlig	O	O
+zutrifft.	O	O
+
+# sentence_id = 57f3b6a2-abe3-6852-5191-636b4c0cd809
+Ähm,	O	O
+kannst	O	O
+du	O	O
+das	O	O
+mal	O	O
+wiederholen	O	O
+bitte?	O	O
+
+# sentence_id = 586921e5-2a70-adcd-8c83-4f97b8a59cff
+Ist	O	O
+das	O	O
+möglich?	O	O
+
+# sentence_id = 59e13449-4ed8-0cc4-6b9f-e875d424aa77
+Ähm,	O	O
+gar	O	O
+nicht.	X	X
+
+# sentence_id = 59eae408-aa6f-6cc7-7604-970f083821fe
+Das	O	O
+war	O	O
+er.	O	O
+
+# sentence_id = 5d2d4d3e-6495-e96f-e01b-998d7a0905b0
+Abstrakte	O	O
+Ideen,	O	O
+abstrakte	O	O
+Gespräche.	O	O
+
+# sentence_id = 5d3710bd-7f9d-51f5-1036-48993def13e4
+Die	O	O
+meisten	O	O
+Menschen	O	O
+sind	O	O
+ziemliche	O	O
+Versager.	X	O
+
+# sentence_id = 5d91c3ed-ca04-c5a1-f7f6-824cf5889f37
+Würden	O	O
+Sie	O	O
+dann	O	O
+sagen,	O	O
+dass	O	O
+der	O	O
+Wunschberuf	O	O
+schon	O	O
+dem	O	O
+jetzigen	O	O
+Beruf	O	O
+entspricht?	O	O
+
+# sentence_id = 5fe015d2-8827-9a38-e1e0-24711fc48b9c
+Also	O	O
+eine	O	O
+Ausbildung	O	O
+abgeschlossen	O	O
+und	O	O
+einen	O	O
+Bachelor	O	O
+abgeschlossen.	O	O
+
+# sentence_id = 60b91903-88fd-c890-6e0d-af18e8dcc4f3
+Das	O	O
+zweite	O	O
+wäre	O	O
+per	O	O
+Videotilfenad	O	O
+mit	O	O
+einem	O	O
+Interviewer,	O	O
+der	O	O
+durch	O	O
+einen	O	O
+Avatar	O	O
+repräsentiert	O	O
+wird,	O	O
+also	O	O
+so	O	O
+ein	O	O
+Avatar	O	O
+wie	O	O
+hier.	O	O
+
+# sentence_id = 61956884-ebee-1a5d-7fd3-fa09df82fdfb
+Ich	O	O
+möchte	O	O
+noch	O	O
+gerne	O	O
+die	O	O
+Gelegenheit	O	O
+geben,	O	O
+offene	O	O
+Fragen	O	O
+zu	O	O
+klären,	O	O
+wenn	O	O
+Sie	O	O
+denn	O	O
+welche	O	O
+haben	O	O
+oder	O	O
+irgend	O	O
+etwas	O	O
+noch	O	O
+berichten	O	O
+möchten.	O	O
+
+# sentence_id = 65adb9fc-8411-6fec-eb2a-5bb68459944d
+Können	O	O
+Sie	O	O
+nochmal	O	O
+wiederholen?	O	O
+
+# sentence_id = 6b0edc08-1a44-9a4b-3b8e-232a888e15fd
+Hallo,	O	O
+ja,	O	O
+ähm,	O	O
+Patrick?	O	O
+
+# sentence_id = 6f45ecef-b3f3-1d3a-183a-2e562e8b4046
+Ich	O	O
+bin	O	O
+ne	O	O
+wissenschaftliche	O	O
+Hilfskraft.	O	O
+
+# sentence_id = 7389064b-ef10-ebf6-a0ec-267af1d62394
+Sind	O	O
+Sie	O	O
+noch	O	X
+nie	X	X
+verheiratet	O	O
+gewesen,	O	O
+ledig	O	O
+oder	O	O
+geschieden?	O	O
+
+# sentence_id = 7396460a-5c9b-d6a9-422e-790a8a88772d
+Per	O	O
+Videotelefonat	O	O
+mit	O	O
+einem	O	O
+Interviewer,	O	O
+per	O	O
+Videotelefonat	O	O
+mit	O	O
+einem	O	O
+Interviewer,	O	O
+der	O	O
+durch	O	O
+einen	O	O
+Avatar	O	O
+repräsentiert	O	O
+wird	O	O
+oder	O	O
+per	O	O
+Videotelefonat	O	O
+mit	O	O
+einem	O	O
+Avatar,	O	O
+der	O	O
+durch	O	O
+eine	O	O
+KI	O	O
+gesteuert	O	O
+wird.	O	O
+
+# sentence_id = 78e935b5-2d05-e930-129c-998bbbbf3ae8
+Ja,	O	O
+ich	O	O
+kann	O	O
+auch	O	O
+lokal	O	O
+groß	O	O
+besonders	O	O
+sein.	O	O
+
+# sentence_id = 7a2c128b-0a87-0f48-3729-c5b097fa7a64
+Kleines	O	O
+technisches	O	O
+Problem.	O	O
+
+# sentence_id = 7e96e216-5fd3-d9d3-55fd-8217e01e5532
+Nicht,	X	X
+dass	O	O
+niemand	X	X
+hinter	O	O
+mir	O	O
+steht	O	O
+im	O	O
+Raum.	O	O
+
+# sentence_id = 8003d9aa-7d31-ee4b-8cd2-bf4ede13a077
+Genau	O	O
+die	O	O
+Zahl,	O	O
+die	O	O
+darstellt,	O	O
+wie	O	O
+zufrieden	O	O
+Sie	O	O
+gerade	O	O
+mit	O	O
+Ihrem	O	O
+Leben	O	O
+sind.	O	O
+
+# sentence_id = 81dc7835-5b91-36c4-ab70-bd553f1a8fae
+Von	O	O
+mir	O	O
+ist	O	O
+alles	O	O
+gut,	O	O
+ich	O	O
+bin	O	O
+Stadler.	O	O
+
+# sentence_id = 86457bd8-1af8-f6e9-5980-078809893d16
+Ich	O	O
+komme	O	O
+auch	O	O
+nicht	X	X
+aus	O	O
+den	O	O
+besten	O	O
+Familienverhältnissen,	O	O
+also	O	O
+dass	O	O
+ich	O	O
+jetzt	O	O
+sage,	O	O
+ich	O	O
+hatte	O	O
+so	O	O
+ein	O	O
+gutes	O	O
+Umfeld,	O	O
+das	O	O
+mich	O	O
+da	O	O
+immer	O	O
+unterstützt	O	O
+hat.	O	O
+
+# sentence_id = 86c76905-20b6-58a5-1596-5f8a83020b9a
+Wir	O	O
+würden	O	O
+im	O	O
+Rahmen	O	O
+der	O	O
+Festivalstudie	O	O
+gerne	O	O
+auf	O	O
+unterschiedliche	O	O
+Lebensbereiche	O	O
+zu	O	O
+sprechen	O	O
+kommen,	O	O
+und	O	O
+im	O	O
+Anschluss	O	O
+interessiert	O	O
+uns	O	O
+dank	O	O
+ganz	O	O
+besonders,	O	O
+äh	O	O
+[UH]	O	O
+wie	O	O
+eine	O	O
+Befragung	O	O
+in	O	O
+dieser	O	O
+VR	O	O
+Umgebung	O	O
+[UH]	O	O
+im	O	O
+Fund	O	O
+bewährt.	O	O
+
+# sentence_id = 877fb829-24f9-45e8-559e-ebdf783ec5e2
+Also	O	O
+eine	O	O
+Vorstufe	O	O
+davon,	O	O
+ja.	O	O
+
+# sentence_id = 889aeebe-ebeb-fbde-f58d-1bafef783aa2
+Wie	O	O
+zufrieden	O	O
+sind	O	O
+Sie	O	O
+gegenwärtig?	O	O
+
+# sentence_id = 88c9a337-58b8-dd88-d7d6-3f1b747467ff
+Um	O	O
+welchen	O	O
+Hochschul	O	O
+-	O	O
+bzw.	O	O
+Studienabschluss	O	O
+behandelt	O	O
+sich	O	O
+dabei	O	O
+Bachelor?	O	O
+
+# sentence_id = 8a5661ab-a5cb-1347-9172-71ca40970fda
+Wo	O	O
+sind	O	O
+wir	O	O
+in	O	O
+Frankfurt	O	O
+jetzt?	O	O
+
+# sentence_id = 8b92d59b-d5a6-9df5-4e2a-b1e9a89e547d
+Ja,	O	O
+okay,	O	O
+ja,	O	O
+verstanden.	O	O
+
+# sentence_id = 8d62b9f5-b9fc-1c7e-eae6-8f3aebba9aba
+Okay,	O	O
+okay,	O	O
+dann	O	O
+das	O	O
+ist	O	O
+gut	O	O
+für	O	O
+mich	O	O
+zu	O	O
+wissen,	O	O
+dass	O	O
+die	O	O
+nicht	X	X
+angezeigt	O	O
+wird,	O	O
+das	O	O
+ist	O	O
+aber	O	O
+wohl	O	O
+der	O	O
+Länge	O	O
+der	O	O
+Liste	O	O
+geschildert,	O	O
+geschuldet,	O	O
+nicht	X	X
+geschildert.	O	O
+
+# sentence_id = 8ff84926-13dc-461c-8bb0-0dd9b77a88a8
+Mit	O	O
+meinen	O	O
+besonderen	O	O
+Beiträgen	O	O
+schaffe	O	O
+ich	O	O
+es,	O	O
+im	O	O
+Mittelpunkt	O	O
+zu	O	O
+stehen.	O	O
+
+# sentence_id = 90ea7530-c65a-50ef-8c80-656077f19c02
+Und	O	O
+noch	O	O
+nie	X	X
+verheiratet.	O	O
+
+# sentence_id = 964aa516-000b-9a9d-312a-584cfd080483
+Reden	O	O
+wir	O	O
+mal	O	O
+ein	O	O
+bisschen.	O	O
+
+# sentence_id = a1483289-61d3-4c44-d883-ffc1094f44dc
+Okay,	O	O
+schon	O	O
+besser,	O	O
+ja.	O	O
+
+# sentence_id = a23dc721-92f4-0acc-d1c5-2a4e02852e8f
+Ja,	O	O
+ich	O	O
+habe	O	O
+Kleinkopf.	O	O
+
+# sentence_id = a402bf21-57a6-4735-343e-5f07ee3704c3
+Also	O	O
+ich	O	O
+war	O	O
+jetzt	O	O
+sehr	O	O
+lange	O	O
+in	O	O
+einer	O	O
+Beziehung,	O	O
+bis	O	O
+dann	O	O
+letztes	O	O
+Jahr	O	O
+die	O	O
+Beziehung	O	O
+kaputt	O	O
+gegangen	O	O
+ist	O	O
+und	O	O
+danach	O	O
+ging	O	O
+es	O	O
+mir	O	O
+als	O	O
+Single	O	O
+nicht	X	X
+gut,	O	O
+das	O	O
+ist	O	O
+glaube	O	O
+ich	O	O
+meistens	O	O
+so,	O	O
+wenn	O	O
+man	O	O
+dann	O	O
+erstmal	O	O
+wieder	O	O
+alles	O	O
+auf	O	O
+sich	O	O
+allein	O	O
+gestellt	O	O
+ist	O	O
+und	O	O
+das	O	O
+hat	O	O
+sich	O	O
+dann	O	O
+nach	O	O
+so	O	O
+ein	O	O
+paar	O	O
+Monaten,	O	O
+einem	O	O
+halben	O	O
+Jahr	O	O
+dann	O	O
+wieder	O	O
+gelegt	O	O
+und	O	O
+jetzt	O	O
+kann	O	O
+ich	O	O
+schon	O	O
+das	O	O
+Gefühl,	O	O
+dass	O	O
+ich	O	O
+mich	O	O
+soweit	O	O
+wohlfühle	O	O
+und	O	O
+dass	O	O
+ich	O	O
+auch	O	O
+dann	O	O
+aktiv	O	O
+wieder	O	O
+auch	O	O
+ohne	X	O
+Probleme	O	O
+auch	O	O
+andere	O	O
+Leute	O	O
+treffen,	O	O
+daten	O	O
+konnte,	O	O
+ohne	O	O
+da	O	O
+jetzt	O	O
+irgendwie	O	O
+gleich,	O	O
+weiß	O	O
+nicht,	X	X
+große	O	O
+Erwartungen	O	O
+zu	O	O
+haben	O	O
+oder	O	O
+große	O	O
+Drang	O	O
+wieder,	O	O
+ich	O	O
+muss	O	O
+jetzt	O	O
+in	O	O
+der	O	O
+Beziehung	O	O
+sein,	O	O
+genau.	O	O
+
+# sentence_id = a48abc6d-4191-4c57-6638-8cf6d33328d0
+Ich	O	O
+muss	O	O
+den	O	O
+Fragebogen	O	O
+anscheinend	O	O
+noch	O	O
+mal	O	O
+neu	O	O
+starten.	O	O
+
+# sentence_id = a6e0fc2d-50ee-270b-2dab-e32d9491830f
+Super,	O	O
+vielen	O	O
+Dank.	O	O
+
+# sentence_id = a839f9e1-0361-2872-b95d-2c00ef8b9f57
+Leuten	O	O
+dann	O	O
+zusammen?	O	O
+
+# sentence_id = ace44e88-76c8-6ac0-003b-f52daf756400
+Sie	O	O
+machen,	O	O
+kommt	O	O
+Ihrem	O	O
+Wunschberuf	O	O
+schon	O	O
+sehr,	O	O
+sehr	O	O
+nahe	O	O
+beziehungsweise	O	O
+Sie	O	O
+sind	O	O
+sozusagen	O	O
+fast	O	O
+dran,	O	O
+das	O	O
+ist	O	O
+wunderbar.	O	O
+
+# sentence_id = b0cdba63-1fbf-84aa-9a9c-7a3537272c4d
+Können	O	O
+Sie	O	O
+nochmal	O	O
+die	O	O
+Frage	O	O
+wiederholen?	O	O
+
+# sentence_id = b15bf2b9-649b-af5b-865e-54f7c170e39c
+Jetzt	O	O
+kommen	O	O
+wir	O	O
+auf	O	O
+ein	O	O
+anderes	O	O
+Thema	O	O
+zu	O	O
+sprechen,	O	O
+Ihr	O	O
+Verhalten	O	O
+in	O	O
+Bezug	O	O
+auf	O	O
+Offline	O	O
+-	O	O
+und	O	O
+Online	O	O
+-Tätigkeiten.	O	O
+
+# sentence_id = b243ed80-8f8f-bb49-b952-d5fe23bfc5a6
+Danke	O	O
+schön,	O	O
+tschüs.	O	O
+
+# sentence_id = b2f97fa5-55c6-bba4-cfd5-f5067ee2ad48
+Ja	O	O
+ja,	O	O
+passt,	O	O
+alles	O	O
+gut.	O	O
+
+# sentence_id = b36ee437-06ef-5dde-6fef-bac6075e174d
+Die	O	O
+ist	O	O
+schon	O	O
+abgedüst.	O	O
+
+# sentence_id = b3bd4e8a-0f35-03f5-0da9-08ba6ea35e13
+Ja,	O	O
+ja,	O	O
+das	O	O
+kann	O	O
+ich	O	O
+mir	O	O
+vorstellen.	O	O
+
+# sentence_id = b4b822da-4255-5732-8fae-9093f7f81e41
+Sehr	O	O
+gut,	O	O
+okay.	O	O
+
+# sentence_id = b51c7385-3674-5326-a4f2-e4daf0b805df
+In	O	O
+jeder	O	O
+Beziehung	O	O
+kann	O	O
+es	O	O
+mal	O	O
+Meinungsverschiedenheiten	O	O
+geben,	O	O
+in	O	O
+unterschiedlichen	O	O
+Bereichen.	O	O
+
+# sentence_id = b8e411b5-b793-1ca6-a559-9cff09e280fe
+Also	O	O
+ich	O	O
+wohne	O	O
+momentan	O	O
+noch	O	O
+in	O	O
+einer	O	O
+WG,	O	O
+also	O	O
+tatsächlich	O	O
+täglich.	O	O
+
+# sentence_id = b9e13c17-ee49-f6bf-9fa8-4dd289435c79
+Ja,	O	O
+also	O	O
+ich	O	O
+würde	O	O
+sagen,	O	O
+das	O	O
+ist	O	O
+so	O	O
+ein	O	O
+Filter	O	O
+in	O	O
+der	O	O
+ersten	O	O
+Kennenlernphase,	O	O
+deswegen,	O	O
+ja.	O	O
+
+# sentence_id = bae6eb62-484e-24fc-3ccd-df22e2a249f0
+Was	O	O
+ist	O	O
+der	O	O
+Unterschied	O	O
+zwischen	O	O
+Teilzeit	O	O
+und	O	O
+nebenher?	O	O
+
+# sentence_id = bae8200b-bf13-cd07-c891-d26e82f91e06
+Mein	O	O
+Name	O	O
+ist	O	O
+Lydia	O	O
+Kleiner	O	O
+und	O	O
+ich	O	O
+begrüße	O	O
+Sie	O	O
+damit	O	O
+ganz	O	O
+herzlich	O	O
+in	O	O
+diesem	O	O
+virtuellen	O	O
+Raum	O	O
+zu	O	O
+Befragungen	O	O
+im	O	O
+Rahmen	O	O
+der	O	O
+FACES	O	O
+-Studie.	O	O
+
+# sentence_id = bb51418b-f27a-90f2-9ed8-e71fdf685537
+Wir	O	O
+sind	O	O
+dann	O	O
+auch	O	O
+schon	O	O
+am	O	O
+Ende	O	O
+angelangt.	O	O
+
+# sentence_id = bb684e9f-44ec-a8a0-7bf0-f8e59995bc5d
+Ähm,	O	O
+20.	O	O
+
+# sentence_id = bdd12f00-ed0f-9255-3308-9a102843f455
+Auch	O	O
+wir.	O	O
+
+# sentence_id = bf3c4d79-485a-2313-857d-58a3e0512d60
+Ich	O	O
+würde	O	O
+sagen,	O	O
+ein	O	O
+bisschen	O	O
+Flexibilität,	O	O
+ein	O	O
+bisschen	O	O
+mehr	O	O
+Modularität	O	O
+in	O	O
+der	O	O
+Bildung,	O	O
+um	O	O
+verschiedenen	O	O
+Bildungstypen	O	O
+zu	O	O
+entsprechen.	O	O
+
+# sentence_id = c03d6ca3-d52c-4619-b031-9cbb87a3f501
+Genau,	O	O
+dementsprechend	O	O
+freuen	O	O
+wir	O	O
+uns	O	O
+wirklich,	O	O
+wenn	O	O
+Sie	O	O
+sich	O	O
+diese	O	O
+Zeit	O	O
+noch	O	O
+nehmen.	O	O
+
+# sentence_id = c3776e12-b978-16de-8987-233866daabcb
+Also,	O	O
+genau,	O	O
+da	O	O
+würde	O	O
+ich	O	O
+sagen,	O	O
+also	O	O
+ein	O	O
+bisschen	O	O
+Probleme	O	O
+mit	O	O
+dem	O	O
+Bildungssystem	O	O
+habe	O	O
+ich,	O	O
+vor	O	O
+allem	O	O
+auch,	O	O
+weil	O	O
+das	O	O
+immer	O	O
+dieses	O	O
+sehr	O	O
+starre	O	O
+Bildungssystem	O	O
+ist,	O	O
+was	O	O
+wenig,	O	O
+sagen	O	O
+wir	O	O
+mal,	O	O
+ja,	O	O
+Varietät	O	O
+erlaubt.	O	O
+
+# sentence_id = c3ebbf1a-bcdd-1241-010b-7a01ad2afb65
+Die	O	O
+folgenden	O	O
+Aussagen	O	O
+können	O	O
+mehr	O	O
+oder	O	O
+weniger	O	O
+auf	O	O
+Sie	O	O
+zutreffen.	O	O
+
+# sentence_id = c562c68e-bfdb-0015-5a53-13a4bdd44bb7
+Ja,	O	O
+aber	O	O
+man	O	O
+muss	O	O
+die	O	O
+Person	O	O
+nicht	O	X
+zwingend	O	O
+kennen,	O	O
+aber	O	O
+so	O	O
+in	O	O
+die	O	O
+Richtung.	O	O
+
+# sentence_id = c5afa178-9bd0-ee62-ad22-c4acc4276b1c
+Okay,	O	O
+dann	O	O
+starten	O	O
+wir	O	O
+wieder	O	O
+mit	O	O
+der	O	O
+Befragung.	O	O
+
+# sentence_id = c64e4559-3d2a-1cd8-f274-9b1889c3029b
+Ich	O	O
+kann	O	O
+auch	O	O
+ein	O	O
+bisschen	O	O
+auf	O	O
+Arts.	O	O
+
+# sentence_id = c8f53fbd-10e7-ba4e-4929-89427f087e2d
+Ähm,	O	O
+3.	O	O
+
+# sentence_id = cdaed335-bbf2-b35e-121c-0669e1ea5bd9
+Sind	O	O
+Sie	O	O
+zurzeit	O	O
+Vollzeiterwerbstätig,	O	O
+Teilzeit,	O	O
+Nebenhererwerbstätig,	O	O
+Nichterwerbstätig?	X	X
+
+# sentence_id = cebdd1e7-d4f2-bffd-9d25-90881a7fab84
+Also	O	O
+am	O	O
+liebsten	O	O
+wäre	O	O
+mir	O	O
+persönlich,	O	O
+glaube	O	O
+ich,	O	O
+die	O	O
+erste	O	O
+Option,	O	O
+also	O	O
+dann	O	O
+Face	O	O
+-to	O	O
+-Face.	O	O
+
+# sentence_id = d03b1f61-1bbe-f684-2a91-a196d1b2f3af
+Das	O	O
+erklärt	O	O
+dann	O	O
+auch	O	O
+mitunter	O	O
+meine	O	O
+Am	O	O
+Haltung.	O	O
+
+# sentence_id = d4dc2ea5-08c8-dffd-9a72-1531701bcc15
+Kennen	O	O
+Sie	O	O
+da	O	O
+ein	O	O
+Angebot,	O	O
+das	O	O
+Ihnen	O	O
+als	O	O
+erstes	O	O
+in	O	O
+den	O	O
+Sinn	O	O
+kommt?	O	O
+
+# sentence_id = d5b9077f-5d1b-912e-3d13-672c5277bc10
+Spanisch,	O	O
+also	O	O
+was	O	O
+gerne	O	O
+mit	O	O
+dem	O	O
+Austausch	O	O
+mit	O	O
+anderen	O	O
+Personen	O	O
+zu	O	O
+tun	O	O
+hat.	O	O
+
+# sentence_id = d703db85-a307-3199-8f4a-9a992652f4f4
+Hmm,	O	O
+auch	O	O
+drei.	O	O
+
+# sentence_id = d7d99dd3-7c9c-4d1f-95f0-cec01dcdd584
+Ich	O	O
+glaube,	O	O
+ich	O	O
+bräuchte	O	O
+einmal	O	O
+ganz	O	O
+kurz	O	O
+den	O	O
+Patrick.	O	O
+
+# sentence_id = dd5b9915-74a9-296b-e89b-d50ac6cc4c78
+Das	O	O
+ist	O	O
+genau,	O	O
+und	O	O
+ist	O	O
+der	O	O
+int	O	O
+genau,	O	O
+ich	O	O
+habe	O	O
+nämlich	O	O
+davor	O	O
+schon	O	O
+den	O	O
+Fragebogen	O	O
+aufgehabt,	O	O
+hatte	O	O
+aber	O	O
+dummerweise	O	O
+auch	O	O
+den	O	O
+[UH]	O	O
+gestreiften	O	O
+Pulli.	O	O
+
+# sentence_id = e05c7fb0-c157-8f74-f052-943e30387fc6
+Bitte	O	O
+sagen	O	O
+Sie	O	O
+mir	O	O
+bei	O	O
+jeder	O	O
+Aussage,	O	O
+ob	O	O
+diese	O	O
+auf	O	O
+Sie	O	O
+gar	O	O
+nicht	X	X
+zutrifft,	O	O
+überwiegend	O	O
+nicht	X	X
+zutrifft,	O	O
+eher	O	O
+nicht	X	X
+zutrifft,	O	O
+eher	O	O
+zutrifft,	O	O
+überwiegend	O	O
+zutrifft	O	O
+oder	O	O
+völlig	O	O
+zutrifft.	O	O
+
+# sentence_id = e1ed7641-44b2-dba7-0ef9-e8e6054841de
+Also	O	O
+meine	O	O
+Frage	O	O
+ist,	O	O
+auf	O	O
+welche,	O	O
+also	O	O
+wie	O	O
+Sie	O	O
+sich	O	O
+auf	O	O
+der	O	O
+Skala	O	O
+verorten	O	O
+würden,	O	O
+bei	O	O
+dem	O	O
+Gefühl,	O	O
+ob	O	O
+Sie	O	O
+sich	O	O
+im	O	O
+gesellschaftlichen	O	O
+Leben	O	O
+dazugehörig	O	O
+fühlen	O	O
+oder	O	O
+ausgeschlossen	X	X
+fühlen.	O	O
+
+# sentence_id = e5f919aa-ddf7-20b0-ed10-0892a881ad04
+Das	O	O
+ist	O	O
+wunderbar,	O	O
+dass	O	O
+Sie	O	O
+soweit	O	O
+sind.	O	O
+
+# sentence_id = e75349df-9336-d4cd-52fe-d14ff0424258
+Erstens,	O	O
+per	O	O
+Videotelefonat	O	O
+mit	O	O
+einem	O	O
+Interviewer,	O	O
+also	O	O
+wie	O	O
+in	O	O
+einem	O	O
+Zoom	O	O
+Call,	O	O
+und	O	O
+zweitens,	O	O
+per	O	O
+Videotelefa	O	O
+Telefonat	O	O
+mit	O	O
+einem	O	O
+Interviewer,	O	O
+der	O	O
+durch	O	O
+n	O	O
+Avatar	O	O
+repräsentiert	O	O
+wird,	O	O
+also	O	O
+so	O	O
+wie	O	O
+ich	O	O
+das	O	O
+gerade	O	O
+bin,	O	O
+oder	O	O
+dritrittens	O	O
+ein	O	O
+Videotelefonat	O	O
+mit	O	O
+einem	O	O
+Avatar,	O	O
+der	O	O
+durch	O	O
+KI	O	O
+gesteuert	O	O
+wird.	O	O
+
+# sentence_id = e762ba8a-1bb2-77b5-1da5-00286c63759c
+Dann	O	O
+machen	O	O
+wir	O	O
+weiter.	O	O
+
+# sentence_id = e79fc0b0-1d77-7079-1ac5-9ffd155e4880
+Ja,	O	O
+also	O	O
+es	O	O
+ist	O	O
+immer	O	O
+noch,	O	O
+also	O	O
+irgendwie	O	O
+ist	O	O
+das,	O	O
+da	O	O
+oben	O	O
+steht	O	O
+Interview,	O	O
+das	O	O
+ist	O	O
+noch	O	O
+ein	O	O
+bisschen	O	O
+verschwommen	O	X
+auch,	O	O
+ja,	O	O
+ein	O	O
+bisschen	O	O
+unscharf.	X	X
+
+# sentence_id = e7d6fadd-76eb-3040-ff94-bc56d5bd342a
+Vielen	O	O
+Dank	O	O
+für	O	O
+Ihre	O	O
+Aufmerksamkeit	O	O
+und	O	O
+wir	O	O
+sehen	O	O
+uns	O	O
+beim	O	O
+nächsten	O	O
+Mal.	O	O
+
+# sentence_id = e90ebc4d-da79-e68f-b424-f815edc173f5
+Auch	O	O
+monatlich.	O	O
+
+# sentence_id = e960a150-2e60-25ee-e80e-3c46d4353cd2
+Der	O	O
+ändert	O	O
+sich	O	O
+natürlich	O	O
+immer	O	O
+ein	O	O
+bisschen	O	O
+über	O	O
+die	O	O
+Lebenszeit,	O	O
+aber	O	O
+da	O	O
+muss	O	O
+ich	O	O
+wahrscheinlich	O	O
+was	O	O
+Spezifisches	O	O
+sagen.	O	O
+
+# sentence_id = ecbef433-d6c4-cf56-3a08-c663fa02ec35
+Darf	O	O
+ich	O	O
+Ihnen	O	O
+noch	O	O
+ein	O	O
+bisschen	O	O
+mehr	O	O
+Zeit	O	O
+geben?	O	O
+
+# sentence_id = ef0c8bdc-e012-b8cb-650b-713d4abf8152
+Ich	O	O
+ziehe	O	O
+viel	O	O
+Kraft	O	O
+daraus,	O	O
+eine	O	O
+ganz	O	O
+besondere	O	O
+Person	O	O
+zu	O	O
+sein.	O	O
+
+# sentence_id = eff812b6-57e2-f63d-96ea-719bfbf685ce
+Teilzeit,	O	O
+Erwerbstätig.	O	O
+
+# sentence_id = f154c1d7-6531-7897-49f5-fe3674d0a0be
+Ich	O	O
+höre	O	O
+dich	O	O
+super,	O	O
+du	O	O
+mich	O	O
+anscheinend	O	O
+nicht.	X	X
+
+# sentence_id = f16ddd54-1b0a-8ffd-8908-95406a417e6e
+Ja,	O	O
+jetzt	O	O
+höre	O	O
+ich	O	O
+ich	O	O
+gut	O	O
+und	O	O
+klar,	O	O
+und	O	O
+dann	O	O
+machen	O	O
+wir	O	O
+mal.	O	O
+
+# sentence_id = f23f8ea6-2c28-6482-835b-1a9a1f497d61
+Dann	O	O
+starten	O	O
+wir	O	O
+mal.	O	O
+
+# sentence_id = f3c303d6-809c-c5ed-2012-d3a680d1f5ce
+Da	O	O
+würde	O	O
+ich	O	O
+mich	O	O
+aufhören	X	O
+wollen,	O	O
+trifft	O	O
+überwiegend	O	O
+nicht	X	X
+zu.	O	O
+
+# sentence_id = f4d687e2-856f-a73d-ada7-2d5d9d46483c
+Alles	O	O
+in	O	O
+allem	O	O
+mit	O	O
+Ihrem	O	O
+Leben.	O	O
+
+# sentence_id = f51ad721-bb77-d693-f36c-3d81f2323e33
+Ist	O	O
+da	O	O
+bei	O	O
+Ihnen	O	O
+was	O	O
+von	O	O
+Bedeutung?	O	O
+
+# sentence_id = f683073e-f159-66b2-b1b0-a32925cefa4f
+Das	O	O
+heißt,	O	O
+ich	O	O
+muss	O	O
+dann	O	O
+noch	O	O
+mal	O	O
+eine	O	O
+neue	O	O
+Eingabe	O	O
+machen.	O	O
+
+# sentence_id = f7bca1ff-57e0-2bc3-ed0e-3052b197e540
+Dann	O	O
+würde	O	O
+ich	O	O
+auch	O	O
+zwei	O	O
+sagen.	O	O
+
+# sentence_id = f835518b-3c40-53f0-2c5c-267138805c1a
+Warte,	O	O
+ich	O	O
+gehe	O	O
+nur	O	O
+mal	O	O
+kurz	O	O
+raus	O	O
+und	O	O
+rein.	O	O
+
+# sentence_id = fb52383a-5f31-a92b-6441-fdb9a5a45ea1
+N	O	O
+zwei.	O	O
+
+# sentence_id = fcd7f93c-fc47-04fe-3c51-4f858d0bfab1
+Also	O	O
+ist	O	O
+alles	O	O
+gut.	O	O
+
+# sentence_id = fce60ca1-4f82-4c44-b875-3bfc8c334391
+Wie	O	O
+oft	O	O
+kommunizieren	O	O
+Sie	O	O
+mit	O	O
+Freunden,	O	O
+mit	O	O
+Familie	O	O
+oder	O	O
+Freunden	O	O
+online?	O	O
+
+# sentence_id = fe13cf4c-15aa-7190-ae31-c98c364affcc
+Das	O	O
+sind	O	O
+es.	O	O
+
+# sentence_id = fe94fd50-8a10-34f8-9fb2-40553aea3d33
+Ähm,	O	O
+man,	O	O
+bitte	O	O
+schön.	O	O
+
