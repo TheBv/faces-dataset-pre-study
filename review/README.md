@@ -4,7 +4,7 @@ A small annotation/fix website for the dataset paper, with two independent
 tracks:
 
 - **Sentences** — negation cue/scope labeling, text only, no audio. The full
-  2000-sentence stratified sample from
+  1,422-sentence stratified sample from
   `../data/neg_samples/neg_anno_annotation_items.csv` (built by
   `psrc/main_utils/create_neg_anno_sample.py`, see `SAMPLING_MANIFESTO.md`
   next to it) — deduplicated, interview/speaker-blinded, and shown in its
@@ -44,8 +44,9 @@ are hidden from its nav entirely rather than just showing an empty queue.
 
 Sentences are always double-covered, by exactly one of the three pairs
 {A,B}, {B,C}, {C,A} over `NEGATION_ANNOTATORS` — cycled by `sent_idx`
-(`presentation_order`) so the 2000 sentences split as evenly as three into
-2000 goes (667/667/666), not just approximately via a hash. Still a pure
+(`presentation_order`) so the 1,422 sentences split exactly evenly
+(474/474/474, i.e. 948 sentences per annotator), not just approximately via a
+hash. Still a pure
 function of the sentence's position — no assignment table, nothing to keep
 in sync (`store.sentence_pair`). This 3-way split only makes sense for
 exactly 3 people, so `NEGATION_ANNOTATORS` must stay a 3-person roster.
@@ -66,11 +67,11 @@ Two separate SQLite databases, and two separate run contexts:
   whose experiment is `Experiment.validInterview = true` (27 of the 34
   experiments in the DB — same restriction `create_neg_anno_sample.py`
   already applies for the sentence CSV), then that player's full `Word` list
-  and splits it into sentences for the transcript track; reads the 2000-row
+  and splits it into sentences for the transcript track; reads the 1,422-row
   `../data/neg_samples/neg_anno_annotation_items.csv` for the sentence
   track. Writes `data/predicted.sqlite` with two tables: `documents` (one
   row per (experiment, role); both the raw per-word reference and a
-  pre-grouped per-line view) and `sentences` (all 2000 rows from the CSV,
+  pre-grouped per-line view) and `sentences` (all 1,422 rows from the CSV,
   blank `predicted_json`). Nothing here needs to run inside the hosted
   container.
 - **Hosted** (`server.py`, a Flask JSON API, + the plain HTML/CSS/JS in
@@ -83,7 +84,7 @@ build_cache.py  --[reads]-->  SurrealDB (Player, Word)
                 --[reads]-->  ../data/neg_samples/neg_anno_annotation_items.csv
                 --[writes]->  data/predicted.sqlite     (read-only, baked into image)
                                  documents: full per-(eid,role) word list
-                                 sentences: all 2000 rows from the CSV, in presentation_order
+                                 sentences: all 1,422 rows from the CSV, in presentation_order
 
 server.py       --[reads]-->  data/predicted.sqlite
                 --[reads]-->  transcription_output/*/{role}.wav   (mounted, ro)
@@ -117,7 +118,7 @@ Configure via environment variables (see `config.py`):
 | `REVIEW_DATA_DIR` | `./data` | holds `predicted.sqlite` |
 | `REVIEW_STATE_DIR` | `./state` | holds `annotations.sqlite` |
 
-The sentence sample itself (which 2000, in what order) is fixed by
+The sentence sample itself (which 1,422 sentences, in what order) is fixed by
 `../data/neg_samples/neg_anno_annotation_items.csv` — re-run
 `create_neg_anno_sample.py` (see `SAMPLING_MANIFESTO.md`) to change it, then
 re-run `build_cache.py`.
@@ -161,6 +162,15 @@ pairwise Cohen's kappa) are also rendered on the Progress tab. Pull those
 once annotation is far enough along; there's no built-in adjudication view —
 with 3 annotators and 2-of-3 overlap on sentences, a disagreement is two
 people vs. nobody, easy to eyeball from an export of `annotations.sqlite`.
+
+The `double_annotate` column of the sample CSV (a 10% subset planned in
+`SAMPLING_MANIFESTO.md`) is not used by this app: every sentence is
+double-covered as described under Coverage. The agreement figures and the
+consolidated reference annotation reported in the paper are not taken from
+`/api/agreement`; they come from the offline scripts in `psrc/main_utils/`
+(`export_negation_conll.py`, `negation_agreement.py`,
+`aggregate_negation_annotations.py`, documented in `NEGATION_CONLL.md`),
+which also exclude annotations flagged as garbled.
 
 ### Feeding annotations into VR_NEG_FACES
 

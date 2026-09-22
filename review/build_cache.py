@@ -5,7 +5,7 @@ review app ships with, in two shapes:
              SurrealDB, for the transcript-correction page (one annotator
              gets one whole audio file to check against the reference
              transcript).
-  sentences  the full 2000-sentence stratified sample from
+  sentences  the full 1,422-sentence stratified sample from
              ../data/neg_samples/neg_anno_annotation_items.csv (built by
              faces-dataset-pre-study/psrc/main_utils/create_neg_anno_sample.py
              — see SAMPLING_MANIFESTO.md there). Already deduplicated,
