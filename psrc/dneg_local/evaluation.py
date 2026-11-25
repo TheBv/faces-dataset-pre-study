@@ -17,7 +17,7 @@ from typing import Any, Dict, List, Optional, Tuple
 
 import torch
 
-from .data import load_hf_dataset
+from .data import CONLL_DIR, load_hf_dataset
 from .metrics import aggregate_runs, binary_prf
 
 BP = os.path.realpath(os.path.join(os.path.realpath(__file__), "../../.."))
@@ -95,12 +95,13 @@ def evaluate_model(model_path: str,
                    batch_size: int = 16,
                    max_length: int = 256,
                    device: Optional[str] = None,
-                   save: bool = True) -> dict:
+                   save: bool = True,
+                   conll_dir: str = CONLL_DIR) -> dict:
     task = task or detect_task(model_path)
     if task not in ("cue", "scope"):
         raise ValueError(f"Cannot infer the task from {model_path!r}; pass task='cue' or 'scope'")
     arch = arch or detect_arch(model_path)
-    ds = load_hf_dataset(task, variant)[split]
+    ds = load_hf_dataset(task, variant, conll_dir)[split]
     tokens, cue_masks = ds["tokens"], ds["cue_masks"]
     # the gold labels for scope match training: cue words are never scope targets
     gold = cue_masks if task == "cue" else [[0 if c else s for c, s in zip(cues, scopes)]

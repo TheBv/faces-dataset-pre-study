@@ -24,6 +24,8 @@ HF_DIR = f"{BP}/data/HF-DATASETS"
 SPLITS = {"train": "train", "val": "eval", "test": "test"}
 CUE_VARIANTS = ("reference", "baseline_cue_unanimous")
 SCOPE_VARIANTS = ("reference", "baseline_scope_union", "baseline_scope_intersection")
+# no-consolidation strategies, only written for the cross-validation folds (psrc/cv_main.py folds)
+UNCONSOLIDATED_VARIANTS = ("annotators_all", "annotator_single", "agreed_only")
 
 Task = Literal["cue", "scope"]
 
@@ -59,7 +61,7 @@ def read_conll(path: str, task: Task) -> Dict[str, list]:
 
 def load_conll_splits(task: Task, variant: str = "reference", conll_dir: str = CONLL_DIR) -> Dict[str, Dict[str, list]]:
     """Read train/val/test of one variant; returns ``{"train"|"eval"|"test": columns}``."""
-    allowed = CUE_VARIANTS if task == "cue" else SCOPE_VARIANTS
+    allowed = (CUE_VARIANTS if task == "cue" else SCOPE_VARIANTS) + UNCONSOLIDATED_VARIANTS
     if variant not in allowed:
         raise ValueError(f"Unknown {task} variant {variant!r}; choose one of {allowed}")
     splits = {}

@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "annotator": "agreed_only",
+  "task": "scope",
+  "sha256": "69b2d8037ca03c63992f68438a91bb809376594c983f720436105bbc10df681b",
+  "blocks": [
+    {
+      "sentence_id": "00b469ea-af1e-2b15-f136-6d3c91cf8c0e",
+      "cue_indices": [
+        25
+      ]
+    },
+    {
+      "sentence_id": "0b45d99b-35cc-e271-68b3-d81e51a0b03e",
+      "cue_indices": [
+        9
+      ]
+    },
+    {
+      "sentence_id": "1747fd2f-5edc-c458-15a5-04717c5c46a0",
+      "cue_indices": [
+        14
+      ]
+    },
+    {
+      "sentence_id": "21a92836-83f9-2139-11fe-70000c0f3600",
+      "cue_indices": [
+        3
+      ]
+    },
+    {
+      "sentence_id": "227db834-3bf3-c696-7904-bcec28f9d360",
+      "cue_indices": [
+        29
+      ]
+    },
+    {
+      "sentence_id": "36a1c86c-8f4f-d332-ee63-67018c0bbfc5",
+      "cue_indices": [
+        3
+      ]
+    },
+    {
+      "sentence_id": "45dbc147-af14-fc9a-ed9a-aa0026441497",
+      "cue_indices": [
+        14
+      ]
+    },
+    {
+      "sentence_id": "47560cff-cd8a-d8db-9a47-72455020d6f7",
+      "cue_indices": [
+        1
+      ]
+    },
+    {
+      "sentence_id": "527c9c03-e4ca-e0bc-5e6f-d8752ac4924e",
+      "cue_indices": [
+        2
+      ]
+    },
+    {
+      "sentence_id": "6378babb-1f49-9e3c-73cc-788a126c935b",
+      "cue_indices": [
+        4
+      ]
+    },
+    {
+      "sentence_id": "808076c3-a482-f208-b110-b7bceda8398c",
+      "cue_indices": [
+        0
+      ]
+    },
+    {
+      "sentence_id": "86843e38-64e0-51b8-5527-f2ad92104fd5",
+      "cue_indices": [
+        4
+      ]
+    },
+    {
+      "sentence_id": "8e6a3a91-26f3-7419-fd96-d2c4a208f9ce",
+      "cue_indices": [
+        0
+      ]
+    },
+    {
+      "sentence_id": "8e6a3a91-26f3-7419-fd96-d2c4a208f9ce",
+      "cue_indices": [
+        1
+      ]
+    },
+    {
+      "sentence_id": "968064f9-1995-2607-e854-84bca6f009c5",
+      "cue_indices": [
+        3
+      ]
+    },
+    {
+      "sentence_id": "b6bb0f19-8cd2-9059-aba0-e823eb2bccd0",
+      "cue_indices": [
+        3
+      ]
+    },
+    {
+      "sentence_id": "e2b03a4c-1cb5-3039-1355-f306598b087d",
+      "cue_indices": [
+        1
+      ]
+    },
+    {
+      "sentence_id": "f3887d49-030f-6939-5c61-a289136d9dde",
+      "cue_indices": [
+        32
+      ]
+    }
+  ]
+}

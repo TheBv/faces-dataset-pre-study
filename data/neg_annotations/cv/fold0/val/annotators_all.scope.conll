@@ -1,0 +1,703 @@
+Nein,	X	O
+nie	O	O
+auch	O	O
+nicht.	O	O
+
+Nein,	O	O
+nie	X	O
+auch	O	O
+nicht.	O	O
+
+Nein,	O	O
+nie	O	O
+auch	O	X
+nicht.	X	O
+
+Nein,	O	O
+nie	O	O
+auch	O	X
+nicht.	X	O
+
+Nein,	O	O
+nie	X	O
+auch	O	O
+nicht.	O	O
+
+Nein,	X	O
+nie	O	O
+auch	O	O
+nicht.	O	O
+
+Bitte	O	O
+sagen	O	O
+Sie	O	O
+mal	O	O
+jede	O	X
+Aussage,	O	X
+ob	O	O
+diese	O	O
+auf	O	X
+Sie	O	X
+gar	O	X
+nicht	X	O
+zutrifft,	O	X
+wenig	O	O
+zutrifft,	O	O
+etwas	O	O
+zutrifft,	O	O
+ziemlich	O	O
+zutrifft	O	O
+oder	O	O
+von	O	O
+und	O	O
+ganz	O	O
+zutrifft.	O	O
+
+Bitte	O	O
+sagen	O	O
+Sie	O	O
+mal	O	O
+jede	O	O
+Aussage,	O	O
+ob	O	X
+diese	O	X
+auf	O	X
+Sie	O	X
+gar	O	X
+nicht	X	O
+zutrifft,	O	X
+wenig	O	O
+zutrifft,	O	O
+etwas	O	O
+zutrifft,	O	O
+ziemlich	O	O
+zutrifft	O	O
+oder	O	O
+von	O	O
+und	O	O
+ganz	O	O
+zutrifft.	O	O
+
+Ansonsten	O	O
+bin	O	O
+ich	O	O
+in	O	O
+keinem	X	O
+Verein.	O	X
+
+Ansonsten	O	O
+bin	O	X
+ich	O	X
+in	O	X
+keinem	X	O
+Verein.	O	X
+
+Entschuldigung,	O	O
+was	O	O
+ist	O	O
+unnötig?	X	O
+
+Er	O	X
+trifft	O	X
+gar	O	X
+nicht	X	O
+zu.	O	X
+
+Er	O	X
+trifft	O	X
+gar	O	X
+nicht	X	O
+zu.	O	X
+
+Ähm,	O	O
+trifft	O	X
+überwiegend	O	X
+nicht	X	O
+zu.	O	X
+
+Ähm,	O	O
+trifft	O	X
+überwiegend	O	X
+nicht	X	O
+zu.	O	X
+
+Ne,	X	O
+hier	O	O
+im	O	O
+Datenzentrum.	O	O
+
+Nicht	O	O
+nur	O	O
+unnützig,	X	O
+sie	O	O
+ist	O	O
+sogar	O	O
+schädlich.	O	O
+
+Nicht	X	O
+nur	O	X
+unnützig,	O	X
+sie	O	O
+ist	O	O
+sogar	O	O
+schädlich.	O	O
+
+Nicht	X	O
+nur	O	X
+unnützig,	O	X
+sie	O	O
+ist	O	O
+sogar	O	O
+schädlich.	O	O
+
+Nicht	O	O
+nur	O	O
+unnützig,	X	O
+sie	O	O
+ist	O	O
+sogar	O	O
+schädlich.	O	O
+
+Selten,	X	O
+nein.	O	O
+
+Selten,	O	O
+nein.	X	O
+
+Selten,	O	O
+nein.	X	O
+
+Selten,	X	O
+nein.	O	O
+
+Ich	O	X
+bin	O	X
+in	O	X
+keinem	X	O
+Verein,	O	X
+also	O	O
+5.	O	O
+
+Ich	O	X
+bin	O	X
+in	O	X
+keinem	X	O
+Verein,	O	X
+also	O	O
+5.	O	O
+
+Das	O	X
+trifft	O	X
+überwiegend	O	X
+nicht	X	O
+zu.	O	X
+
+Das	O	X
+trifft	O	X
+überwiegend	O	X
+nicht	X	O
+zu.	O	X
+
+Wer	O	X
+sich	O	X
+für	O	X
+die	O	X
+Zwecke	O	X
+anderer	O	X
+ausnutzen	O	X
+lässt,	O	X
+ohne	O	X
+es	O	X
+zu	O	X
+merken,	O	X
+verdient	O	X
+kein	X	O
+Mitleid.	O	X
+
+Wer	O	X
+sich	O	X
+für	O	X
+die	O	X
+Zwecke	O	X
+anderer	O	X
+ausnutzen	O	X
+lässt,	O	X
+ohne	O	X
+es	O	X
+zu	O	X
+merken,	O	X
+verdient	O	X
+kein	X	O
+Mitleid.	O	X
+
+Trifft	O	X
+er	O	X
+nicht	X	O
+zu.	O	X
+
+Trifft	O	X
+er	O	X
+nicht	X	O
+zu.	O	X
+
+Nö,	X	O
+eigentlich	O	O
+nicht.	O	O
+
+Nö,	O	O
+eigentlich	O	X
+nicht.	X	O
+
+Nö,	X	O
+eigentlich	O	O
+nicht.	O	O
+
+Nö,	O	O
+eigentlich	O	X
+nicht.	X	O
+
+Trifft	O	X
+eher	O	X
+nicht	X	O
+zu.	O	X
+
+Trifft	O	X
+eher	O	X
+nicht	X	O
+zu.	O	X
+
+Die	O	X
+Beantwortung	O	X
+dauert	O	X
+nicht	X	O
+länger	O	X
+als	O	X
+fünf	O	X
+Minuten.	O	X
+
+Die	O	X
+Beantwortung	O	X
+dauert	O	X
+nicht	X	O
+länger	O	X
+als	O	X
+fünf	O	X
+Minuten.	O	X
+
+Weiß	O	X
+nicht.	X	O
+
+Weiß	O	X
+nicht.	X	O
+
+Bescheidenheit	O	X
+ist	O	X
+nicht	X	O
+nur	O	X
+unnützig,	O	X
+sie	O	X
+ist	O	X
+sogar	O	X
+schädlich.	O	X
+
+Bescheidenheit	O	X
+ist	O	X
+nicht	X	O
+nur	O	X
+unnützig,	O	X
+sie	O	X
+ist	O	X
+sogar	O	X
+schädlich.	O	X
+
+Ja,	O	O
+YouTube	O	O
+tatsächlich	O	O
+ist	O	O
+glaube	O	O
+ich	O	O
+das	O	O
+meiste	O	O
+an	O	O
+Videos,	O	O
+wie	O	O
+was	O	O
+funktioniert,	O	O
+wie	O	O
+man	O	O
+was	O	O
+zusammenschrauben	O	O
+muss,	O	O
+keine	X	O
+Ahnung.	O	X
+
+Ja,	O	O
+YouTube	O	O
+tatsächlich	O	O
+ist	O	O
+glaube	O	O
+ich	O	O
+das	O	O
+meiste	O	O
+an	O	O
+Videos,	O	O
+wie	O	O
+was	O	O
+funktioniert,	O	O
+wie	O	O
+man	O	O
+was	O	O
+zusammenschrauben	O	O
+muss,	O	O
+keine	X	O
+Ahnung.	O	X
+
+Im	O	X
+Umgang	O	X
+mit	O	X
+Menschen	O	X
+kann	O	X
+man	O	X
+nie	X	O
+vorsichtig	O	X
+genug	O	X
+sein.	O	X
+
+Im	O	X
+Umgang	O	X
+mit	O	X
+Menschen	O	X
+kann	O	X
+man	O	X
+nie	X	O
+vorsichtig	O	X
+genug	O	X
+sein.	O	X
+
+Ich	O	X
+weiß	O	X
+jetzt	O	X
+nicht	X	O
+genau,	O	X
+wie	O	X
+man	O	X
+das	O	X
+einordnet.	O	X
+
+Ich	O	X
+weiß	O	X
+jetzt	O	X
+nicht	X	O
+genau,	O	X
+wie	O	X
+man	O	X
+das	O	X
+einordnet.	O	X
+
+Aber	O	O
+trifft	O	X
+eher	O	X
+nicht	X	O
+so.	O	X
+
+Aber	O	X
+trifft	O	X
+eher	O	X
+nicht	X	O
+so.	O	X
+
+Nein,	X	O
+ich	O	O
+habe	O	O
+Eis.	O	O
+
+Nein,	X	O
+ich	O	O
+habe	O	O
+Eis.	O	O
+
+Und	O	O
+dass	O	O
+man,	O	O
+aber	O	O
+das	O	O
+ist	O	O
+halt,	O	O
+ich	O	X
+weiß	O	X
+nicht,	X	O
+inwiefern	O	X
+man	O	X
+das	O	X
+mit	O	X
+Studium	O	X
+gut	O	X
+hätte	O	X
+lösen	O	X
+können.	O	X
+
+Und	O	O
+dass	O	O
+man,	O	O
+aber	O	O
+das	O	O
+ist	O	O
+halt,	O	O
+ich	O	X
+weiß	O	X
+nicht,	X	O
+inwiefern	O	O
+man	O	O
+das	O	O
+mit	O	O
+Studium	O	O
+gut	O	O
+hätte	O	O
+lösen	O	O
+können.	O	O
+
+Gibt	O	X
+es	O	X
+eigentlich	O	X
+eher	O	X
+selten.	X	O
+
+Sind	O	O
+sie	O	O
+verheiratet	O	O
+und	O	O
+zusammenlebend,	O	O
+verheiratet	O	O
+und	O	O
+getrennt	O	O
+lebend,	O	O
+geschieden,	O	O
+verwitwet	O	O
+oder	O	O
+noch	O	X
+nie	X	O
+verheiratet	O	X
+gewesen?	O	X
+
+Sind	O	X
+sie	O	X
+verheiratet	O	O
+und	O	O
+zusammenlebend,	O	O
+verheiratet	O	O
+und	O	O
+getrennt	O	O
+lebend,	O	O
+geschieden,	O	O
+verwitwet	O	O
+oder	O	O
+noch	O	X
+nie	X	O
+verheiratet	O	X
+gewesen?	O	X
+
+Dann	O	O
+machen	O	O
+wir	O	O
+es	O	O
+mal	O	O
+klassisch	O	O
+für	O	O
+einen,	O	O
+dann	O	O
+sagen	O	O
+wir	O	O
+mal	O	O
+tatsächlich	O	O
+5,	O	O
+weil	O	X
+ich	O	X
+in	O	X
+keinem	X	O
+Verein	O	X
+bin.	O	X
+
+Das	O	O
+ist	O	O
+unser	O	O
+Hauptthema,	O	O
+aber	O	O
+bisher	O	O
+hatten	O	X
+wir	O	X
+noch	O	X
+keine	X	O
+Meinungsverschiedenheiten,	O	X
+die	O	X
+ganz	O	X
+schlimm	O	X
+in	O	X
+die	O	X
+Tiefe	O	X
+gehen	O	X
+oder	O	O
+wo	O	O
+wir	O	O
+gar	O	O
+nicht	O	O
+auf	O	O
+einen	O	O
+Nenner	O	O
+kommen.	O	O
+
+Das	O	O
+ist	O	O
+unser	O	O
+Hauptthema,	O	O
+aber	O	O
+bisher	O	O
+hatten	O	O
+wir	O	O
+noch	O	O
+keine	O	O
+Meinungsverschiedenheiten,	O	O
+die	O	O
+ganz	O	O
+schlimm	O	O
+in	O	O
+die	O	O
+Tiefe	O	O
+gehen	O	O
+oder	O	O
+wo	O	X
+wir	O	X
+gar	X	O
+nicht	X	O
+auf	O	X
+einen	O	X
+Nenner	O	X
+kommen.	O	X
+
+Das	O	O
+ist	O	O
+unser	O	O
+Hauptthema,	O	O
+aber	O	O
+bisher	O	O
+hatten	O	O
+wir	O	O
+noch	O	O
+keine	O	O
+Meinungsverschiedenheiten,	O	O
+die	O	O
+ganz	O	O
+schlimm	O	O
+in	O	O
+die	O	O
+Tiefe	O	O
+gehen	O	O
+oder	O	O
+wo	O	X
+wir	O	X
+gar	O	X
+nicht	X	O
+auf	O	X
+einen	O	X
+Nenner	O	X
+kommen.	O	X
+
+Ganz	O	O
+allgemein	O	O
+gesprochen,	O	O
+glauben	O	O
+Sie,	O	O
+dass	O	O
+man	O	X
+im	O	X
+Umgang	O	X
+mit	O	X
+anderen	O	X
+Menschen	O	X
+nicht	X	O
+vorsichtig	O	X
+genug	O	X
+sein	O	X
+kann	O	X
+oder	O	O
+dass	O	O
+man	O	O
+den	O	O
+meisten	O	O
+Menschen	O	O
+vertrauen	O	O
+kann?	O	O
+
+Ganz	O	O
+allgemein	O	O
+gesprochen,	O	O
+glauben	O	O
+Sie,	O	O
+dass	O	O
+man	O	X
+im	O	X
+Umgang	O	X
+mit	O	X
+anderen	O	X
+Menschen	O	X
+nicht	X	O
+vorsichtig	O	X
+genug	O	X
+sein	O	X
+kann	O	X
+oder	O	O
+dass	O	O
+man	O	O
+den	O	O
+meisten	O	O
+Menschen	O	O
+vertrauen	O	O
+kann?	O	O
+
+Kommen	O	O
+wir	O	O
+zu	O	O
+Ihrer	O	O
+aktuellen	O	O
+Erwerbssituation,	O	O
+sind	O	X
+Sie	O	X
+zurzeit	O	O
+Vollzeiterwerbstätig,	O	O
+Teilzeit,	O	O
+nebenher	O	O
+oder	O	O
+nicht	X	O
+Erwerbssichtig.	O	X
+
+Kommen	O	O
+wir	O	O
+zu	O	O
+Ihrer	O	O
+aktuellen	O	O
+Erwerbssituation,	O	O
+sind	O	O
+Sie	O	O
+zurzeit	O	O
+Vollzeiterwerbstätig,	O	O
+Teilzeit,	O	O
+nebenher	O	O
+oder	O	O
+nicht	X	O
+Erwerbssichtig.	O	X
+
+Trifft	O	X
+gar	O	X
+nicht	X	O
+zu.	O	X
+
+Trifft	O	X
+gar	O	X
+nicht	X	O
+zu.	O	X
+
+Oh,	O	O
+ne.	X	O
+
+Oh,	O	O
+ne.	X	O
+

@@ -16,7 +16,7 @@ from datasets import DatasetDict
 from transformers import (AutoModelForTokenClassification, AutoTokenizer, DataCollatorForTokenClassification,
                           PreTrainedTokenizer, Trainer, TrainingArguments)
 
-from .data import load_hf_dataset, remove_cue_from_scope, replace_cue_special_token
+from .data import CONLL_DIR, load_hf_dataset, remove_cue_from_scope, replace_cue_special_token
 from .metrics import compute_prf
 from .preprocessing import PreprocessorUtility, with_word_spaces
 from .telegram_callback import TelegramLoggingCallback, send_telegram_message
@@ -60,15 +60,16 @@ def make_training_args(out_dir: str, epochs: int, batchsize: int, learning_rate:
     )
 
 
-def evaluate_and_report(trainer: Trainer, ds_dict: DatasetDict, exp_name: str, model_dir: str, config: dict) -> dict:
+def evaluate_and_report(trainer: Trainer, ds_dict: DatasetDict, exp_name: str, model_dir: str, config: dict,
+                        result_dir: str = RESULT_DIR) -> dict:
     """Evaluate the (best) model on eval and test, store results next to all other runs."""
     results = {"config": config,
                "eval": trainer.evaluate(ds_dict["eval"], metric_key_prefix="eval"),
                "test": trainer.evaluate(ds_dict["test"], metric_key_prefix="test")}
     shutil.rmtree(f"{model_dir}/checkpoints", ignore_errors=True)
 
-    os.makedirs(RESULT_DIR, exist_ok=True)
-    with open(f"{RESULT_DIR}/{exp_name}.json", "w") as f:
+    os.makedirs(result_dir, exist_ok=True)
+    with open(f"{result_dir}/{exp_name}.json", "w") as f:
         json.dump(results, f, indent=2)
     with open(f"{model_dir}/results.json", "w") as f:
         json.dump(results, f, indent=2)
@@ -92,7 +93,9 @@ def _train_plain(task: str,
                  learning_rate: float,
                  max_length: int,
                  seed: int,
-                 config: dict) -> dict:
+                 config: dict,
+                 model_dir: str = None,
+                 result_dir: str = RESULT_DIR) -> dict:
     too_long = count_too_long(ds_dict, tokenizer, max_length)
     if any(too_long.values()):
         print(f"WARNING: examples longer than max_length={max_length} are truncated "
@@ -112,7 +115,7 @@ def _train_plain(task: str,
     if len(tokenizer) != model.get_input_embeddings().weight.size(0):
         model.resize_token_embeddings(len(tokenizer))
 
-    model_dir = f"{MODEL_DIR}/{task.upper()}_PLAIN/{exp_name}"
+    model_dir = model_dir or f"{MODEL_DIR}/{task.upper()}_PLAIN/{exp_name}"
     trainer = Trainer(
         model=model,
         args=make_training_args(f"{model_dir}/checkpoints", epochs, batchsize, learning_rate, seed),
@@ -129,7 +132,8 @@ def _train_plain(task: str,
     return evaluate_and_report(trainer, ds_dict, exp_name, model_dir,
                                {**config, "task": task, "architecture": "plain", "bert_model": bert_model,
                                 "epochs": epochs, "batchsize": batchsize, "learning_rate": learning_rate,
-                                "max_length": max_length, "seed": seed, "too_long": too_long})
+                                "max_length": max_length, "seed": seed, "too_long": too_long},
+                               result_dir=result_dir)
 
 
 def train_cue_plain(exp_name: str,
@@ -139,11 +143,15 @@ def train_cue_plain(exp_name: str,
                     batchsize: int = 16,
                     learning_rate: float = 2e-5,
                     max_length: int = 256,
-                    seed: int = 42) -> dict:
+                    seed: int = 42,
+                    conll_dir: str = CONLL_DIR,
+                    model_dir: str = None,
+                    result_dir: str = RESULT_DIR) -> dict:
     tokenizer = AutoTokenizer.from_pretrained(bert_model, trust_remote_code=True)
-    ds_dict = load_hf_dataset("cue", variant)
+    ds_dict = load_hf_dataset("cue", variant, conll_dir)
     return _train_plain("cue", exp_name, ds_dict, tokenizer, CUE_ID2LABEL, bert_model, epochs, batchsize,
-                        learning_rate, max_length, seed, {"variant": variant})
+                        learning_rate, max_length, seed, {"variant": variant, "conll_dir": conll_dir},
+                        model_dir, result_dir)
 
 
 def train_scope_plain(exp_name: str,
@@ -153,11 +161,15 @@ def train_scope_plain(exp_name: str,
                       batchsize: int = 16,
                       learning_rate: float = 2e-5,
                       max_length: int = 256,
-                      seed: int = 42) -> dict:
+                      seed: int = 42,
+                      conll_dir: str = CONLL_DIR,
+                      model_dir: str = None,
+                      result_dir: str = RESULT_DIR) -> dict:
     tokenizer = AutoTokenizer.from_pretrained(bert_model, trust_remote_code=True)
     tokenizer.add_special_tokens({"additional_special_tokens": [CUE_SPECIAL_TOKEN]})
-    ds_dict = load_hf_dataset("scope", variant)
+    ds_dict = load_hf_dataset("scope", variant, conll_dir)
     ds_dict = ds_dict.map(remove_cue_from_scope)
     ds_dict = ds_dict.map(partial(replace_cue_special_token, cue_special_token=CUE_SPECIAL_TOKEN))
     return _train_plain("scope", exp_name, ds_dict, tokenizer, SCOPE_ID2LABEL, bert_model, epochs, batchsize,
-                        learning_rate, max_length, seed, {"variant": variant})
+                        learning_rate, max_length, seed, {"variant": variant, "conll_dir": conll_dir},
+                        model_dir, result_dir)

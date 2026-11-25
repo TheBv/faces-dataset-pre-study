@@ -1,0 +1,320 @@
+{
+  "method": "cue union + regularized binary Dawid-Skene MAP-EM scope aggregation",
+  "version": 1,
+  "fit_split": "train",
+  "include_garbled": false,
+  "ambiguous_alignment_sentence_ids": [
+    "a879afc1-3c73-b0d3-d337-45faeb045aa6"
+  ],
+  "counts": {
+    "sentences": 1422,
+    "positive_sentences": 281,
+    "single_annotator_sentences": 24,
+    "cue_union_tokens": 356,
+    "cue_tokens_added_beyond_unanimity": 80,
+    "probabilistic_scope_groups": 88,
+    "scope_groups": 342,
+    "ambiguous_alignment_groups": 3,
+    "overlap_union_groups": 12,
+    "disputed_scope_tokens": 312,
+    "single_source_scope_tokens": 1117,
+    "low_confidence_disputed_scope_tokens": 99,
+    "agreed_scope_groups": 178,
+    "single_source_scope_groups": 76
+  },
+  "splits": {
+    "val": {
+      "sentences": 159,
+      "scope_groups": 38
+    },
+    "test": {
+      "sentences": 315,
+      "scope_groups": 71
+    },
+    "train": {
+      "sentences": 948,
+      "scope_groups": 233
+    }
+  },
+  "excluded_garbled_annotations": [
+    {
+      "sentence_id": "0ac4171a-4015-6f7e-fbb2-5128f1511731",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "0b45d99b-35cc-e271-68b3-d81e51a0b03e",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "1732ea5e-52b4-83b1-c08a-9fca675e9032",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "1c2f268e-4f98-adf5-3c1b-56678658460f",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "32a5f6e2-aa9c-a8a6-3192-fbd6bdc6734b",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "47560cff-cd8a-d8db-9a47-72455020d6f7",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "4bb75e54-a2ef-47f8-94b4-14ed8cac2a61",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "4c4e5e5d-4bd8-8c53-72fa-7d106564474d",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "60b91903-88fd-c890-6e0d-af18e8dcc4f3",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "75b2f5f6-ac57-f131-bbcf-32f8de76b7d1",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "8539ae4e-eb96-aef4-077e-592c9d71fab4",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "907d0c31-66c3-5164-0207-7b30b05f54e6",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "95997482-3d2d-1c4f-eeb5-cd45da5fff77",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "a27e406e-cc05-4604-47b2-e1b9e25029d0",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "a7aa4004-7451-6cf6-2c7f-0f60a9922b6b",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "ca352f2a-cb75-ce45-cdac-72718d467133",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "d0047f8d-7917-fa9a-e20e-1d17181be0cc",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "d40a0cd2-b9f8-028f-ddf7-035f0fe6a383",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "d4d93fbf-4f9e-6721-1491-ed6f7e9125dd",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "e42e22d0-916b-e6a8-b85d-3b2b8e1e7c65",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "e5c55530-524e-a53a-0833-1af795b4425b",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "ecd40aa2-a46b-00c7-cda7-a5468e8a17db",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "f3c303d6-809c-c5ed-2012-d3a680d1f5ce",
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "fec6edba-1b78-ee72-9d08-64160a37957d",
+      "annotator": "Andy"
+    }
+  ],
+  "sentences_with_no_usable_annotation": [],
+  "source_annotation_rows_sha256": "15535d954608fa2112a82eb0b130f61299e0f182c5fc0393457c7e653943c9bc",
+  "sample_sha256": "28ff9174603879a9eeb1795f5dcb9511ed8de5f664384c0748d0a9163a82dea3",
+  "model": {
+    "prevalence": 0.3063609005358628,
+    "annotators": {
+      "Andy": {
+        "sensitivity": 0.9746373429051375,
+        "specificity": 0.9834392003095023
+      },
+      "Leon": {
+        "sensitivity": 0.8489080562353624,
+        "specificity": 0.9817779838690204
+      },
+      "Patrick": {
+        "sensitivity": 0.9574715371846901,
+        "specificity": 0.9115866897696769
+      }
+    },
+    "converged": true,
+    "iterations": 211,
+    "max_parameter_change": 9.654083088506127e-09,
+    "training_tokens": 2416,
+    "response_patterns": 12,
+    "prior_strength": 10.0,
+    "prior_accuracy_mode": 0.9,
+    "initial_accuracy": 0.9,
+    "tolerance": 1e-08,
+    "max_iterations": 1000,
+    "training_ratings_per_annotator": {
+      "Andy": 1874,
+      "Leon": 1522,
+      "Patrick": 1436
+    }
+  },
+  "sensitivity_models": {
+    "weaker_prior": {
+      "prevalence": 0.30759484530900166,
+      "annotators": {
+        "Andy": {
+          "sensitivity": 0.9785435053491229,
+          "specificity": 0.9865137274800562
+        },
+        "Leon": {
+          "sensitivity": 0.8434696640387268,
+          "specificity": 0.9825137810187025
+        },
+        "Patrick": {
+          "sensitivity": 0.9553051725663904,
+          "specificity": 0.910681125381899
+        }
+      },
+      "converged": true,
+      "iterations": 328,
+      "max_parameter_change": 9.9161199251796e-09,
+      "training_tokens": 2416,
+      "response_patterns": 12,
+      "prior_strength": 5.0,
+      "prior_accuracy_mode": 0.9,
+      "initial_accuracy": 0.9,
+      "tolerance": 1e-08,
+      "max_iterations": 1000,
+      "training_ratings_per_annotator": {
+        "Andy": 1874,
+        "Leon": 1522,
+        "Patrick": 1436
+      }
+    },
+    "stronger_prior": {
+      "prevalence": 0.30486193652993776,
+      "annotators": {
+        "Andy": {
+          "sensitivity": 0.9688861196685041,
+          "specificity": 0.9792928456554121
+        },
+        "Leon": {
+          "sensitivity": 0.8564687112950212,
+          "specificity": 0.9806320393220627
+        },
+        "Patrick": {
+          "sensitivity": 0.9592096906880627,
+          "specificity": 0.9127840474205998
+        }
+      },
+      "converged": true,
+      "iterations": 136,
+      "max_parameter_change": 9.98250881956153e-09,
+      "training_tokens": 2416,
+      "response_patterns": 12,
+      "prior_strength": 20.0,
+      "prior_accuracy_mode": 0.9,
+      "initial_accuracy": 0.9,
+      "tolerance": 1e-08,
+      "max_iterations": 1000,
+      "training_ratings_per_annotator": {
+        "Andy": 1874,
+        "Leon": 1522,
+        "Patrick": 1436
+      }
+    },
+    "initial_accuracy_0.7": {
+      "prevalence": 0.3063609028564653,
+      "annotators": {
+        "Andy": {
+          "sensitivity": 0.9746373400991436,
+          "specificity": 0.9834392021406884
+        },
+        "Leon": {
+          "sensitivity": 0.8489080525453728,
+          "specificity": 0.9817779851378382
+        },
+        "Patrick": {
+          "sensitivity": 0.9574715338847968,
+          "specificity": 0.9115866910408488
+        }
+      },
+      "converged": true,
+      "iterations": 242,
+      "max_parameter_change": 9.845633197613779e-09,
+      "training_tokens": 2416,
+      "response_patterns": 12,
+      "prior_strength": 10.0,
+      "prior_accuracy_mode": 0.9,
+      "initial_accuracy": 0.7,
+      "tolerance": 1e-08,
+      "max_iterations": 1000,
+      "training_ratings_per_annotator": {
+        "Andy": 1874,
+        "Leon": 1522,
+        "Patrick": 1436
+      }
+    },
+    "initial_accuracy_0.97": {
+      "prevalence": 0.3063609010751458,
+      "annotators": {
+        "Andy": {
+          "sensitivity": 0.9746373422529405,
+          "specificity": 0.983439200735005
+        },
+        "Leon": {
+          "sensitivity": 0.8489080553779258,
+          "specificity": 0.9817779841638914
+        },
+        "Patrick": {
+          "sensitivity": 0.9574715364178538,
+          "specificity": 0.9115866900651243
+        }
+      },
+      "converged": true,
+      "iterations": 190,
+      "max_parameter_change": 9.698586156403621e-09,
+      "training_tokens": 2416,
+      "response_patterns": 12,
+      "prior_strength": 10.0,
+      "prior_accuracy_mode": 0.9,
+      "initial_accuracy": 0.97,
+      "tolerance": 1e-08,
+      "max_iterations": 1000,
+      "training_ratings_per_annotator": {
+        "Andy": 1874,
+        "Leon": 1522,
+        "Patrick": 1436
+      }
+    }
+  },
+  "sensitivity_changed_scope_tokens": {
+    "weaker_prior": 42,
+    "stronger_prior": 15,
+    "initial_accuracy_0.7": 0,
+    "initial_accuracy_0.97": 0
+  },
+  "baseline_changed_scope_tokens": {
+    "scope_union": 216,
+    "scope_intersection": 96
+  },
+  "warnings": [],
+  "limitations": [
+    "Model probabilities are conditional on MAP parameters, not calibrated confidence.",
+    "Single-source scopes are copied; their posterior is null.",
+    "Ambiguous cue components retain exact-set proposals and can have overlapping cues.",
+    "Token decisions preserve unanimous votes; only disagreements use the model.",
+    "Cue/scope subword boundaries are preserved in sources, not inferred in the reference."
+  ]
+}

@@ -1,0 +1,472 @@
+{
+  "version": 1,
+  "annotator": "annotators_all",
+  "task": "scope",
+  "sha256": "0ccf0b04987676ae9932c09df1f8490d271258db6221dbf4fefc65d48a005c47",
+  "blocks": [
+    {
+      "sentence_id": "032e588c-d091-dbc9-fd7e-6772c2435643",
+      "cue_indices": [
+        6
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "09a0ceee-c010-0644-c62d-ccf44102ab6e",
+      "cue_indices": [
+        19
+      ],
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "09a0ceee-c010-0644-c62d-ccf44102ab6e",
+      "cue_indices": [
+        19
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "0fdd6b58-42cc-8c91-655f-6d16c166a1a9",
+      "cue_indices": [
+        3
+      ],
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "0fdd6b58-42cc-8c91-655f-6d16c166a1a9",
+      "cue_indices": [
+        3
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "20bbd553-7502-949f-6a40-26389cfd5777",
+      "cue_indices": [
+        1
+      ],
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "20bbd553-7502-949f-6a40-26389cfd5777",
+      "cue_indices": [
+        1
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "20f4d53c-cbf6-8d06-f0d6-2a3de4637e48",
+      "cue_indices": [
+        36
+      ],
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "20f4d53c-cbf6-8d06-f0d6-2a3de4637e48",
+      "cue_indices": [
+        3
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "20f4d53c-cbf6-8d06-f0d6-2a3de4637e48",
+      "cue_indices": [
+        36
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "2a368731-f29f-afad-9339-3cabb6386f02",
+      "cue_indices": [
+        2
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "2a368731-f29f-afad-9339-3cabb6386f02",
+      "cue_indices": [
+        2
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "2e0e2d9e-5af4-1bfd-dc60-8197e185018e",
+      "cue_indices": [
+        3
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "2e0e2d9e-5af4-1bfd-dc60-8197e185018e",
+      "cue_indices": [
+        3
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "322842ce-31a7-ea99-110c-40eb1a4e933d",
+      "cue_indices": [
+        3
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "322842ce-31a7-ea99-110c-40eb1a4e933d",
+      "cue_indices": [
+        3
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "500032fd-70f0-d944-f9f5-4109d9bc70bd",
+      "cue_indices": [
+        24
+      ],
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "500032fd-70f0-d944-f9f5-4109d9bc70bd",
+      "cue_indices": [
+        24
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "6445525f-e0c6-c3bb-0b89-4e77afa929f2",
+      "cue_indices": [
+        0
+      ],
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "6445525f-e0c6-c3bb-0b89-4e77afa929f2",
+      "cue_indices": [
+        5
+      ],
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "6445525f-e0c6-c3bb-0b89-4e77afa929f2",
+      "cue_indices": [
+        13
+      ],
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "6445525f-e0c6-c3bb-0b89-4e77afa929f2",
+      "cue_indices": [
+        0
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "6445525f-e0c6-c3bb-0b89-4e77afa929f2",
+      "cue_indices": [
+        5
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "6c9b2d3f-308f-bb1c-0711-529fe7fd3965",
+      "cue_indices": [
+        4
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "6c9b2d3f-308f-bb1c-0711-529fe7fd3965",
+      "cue_indices": [
+        4
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "85f8af7c-bb44-7e9b-fdb8-006ebfcef537",
+      "cue_indices": [
+        3
+      ],
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "85f8af7c-bb44-7e9b-fdb8-006ebfcef537",
+      "cue_indices": [
+        3
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "8b845136-4783-d62f-1cad-f5d1f7a5c090",
+      "cue_indices": [
+        6
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "8b845136-4783-d62f-1cad-f5d1f7a5c090",
+      "cue_indices": [
+        6
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "9650c2a3-4daf-f095-a868-c062cc6db9eb",
+      "cue_indices": [
+        1
+      ],
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "9650c2a3-4daf-f095-a868-c062cc6db9eb",
+      "cue_indices": [
+        1
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "9778c351-b278-e7bb-5e59-131230f15db4",
+      "cue_indices": [
+        7
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "9778c351-b278-e7bb-5e59-131230f15db4",
+      "cue_indices": [
+        7
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "9b24baf0-304b-8b33-61ae-25e0a9fa01f4",
+      "cue_indices": [
+        14
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "9b24baf0-304b-8b33-61ae-25e0a9fa01f4",
+      "cue_indices": [
+        14
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "9fe1f4a9-d411-9282-d3f4-11f2c2cae800",
+      "cue_indices": [
+        3
+      ],
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "9fe1f4a9-d411-9282-d3f4-11f2c2cae800",
+      "cue_indices": [
+        15
+      ],
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "9fe1f4a9-d411-9282-d3f4-11f2c2cae800",
+      "cue_indices": [
+        17
+      ],
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "9fe1f4a9-d411-9282-d3f4-11f2c2cae800",
+      "cue_indices": [
+        20
+      ],
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "9fe1f4a9-d411-9282-d3f4-11f2c2cae800",
+      "cue_indices": [
+        15
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "9fe1f4a9-d411-9282-d3f4-11f2c2cae800",
+      "cue_indices": [
+        17
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "9fe1f4a9-d411-9282-d3f4-11f2c2cae800",
+      "cue_indices": [
+        20
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "9fe1f4a9-d411-9282-d3f4-11f2c2cae800",
+      "cue_indices": [
+        3
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "a848b6e3-3734-8104-5a8a-596dff5a0c47",
+      "cue_indices": [
+        1
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "a848b6e3-3734-8104-5a8a-596dff5a0c47",
+      "cue_indices": [
+        1
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "a879afc1-3c73-b0d3-d337-45faeb045aa6",
+      "cue_indices": [
+        0
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "a879afc1-3c73-b0d3-d337-45faeb045aa6",
+      "cue_indices": [
+        1
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "a879afc1-3c73-b0d3-d337-45faeb045aa6",
+      "cue_indices": [
+        4
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "a879afc1-3c73-b0d3-d337-45faeb045aa6",
+      "cue_indices": [
+        4
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "a879afc1-3c73-b0d3-d337-45faeb045aa6",
+      "cue_indices": [
+        0,
+        1
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "b2ebd98f-f0c2-7842-3a3d-02156c23e36e",
+      "cue_indices": [
+        7
+      ],
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "b2ebd98f-f0c2-7842-3a3d-02156c23e36e",
+      "cue_indices": [
+        7
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "b7e99f9d-8331-cd16-8145-cc0177a1affc",
+      "cue_indices": [
+        3,
+        4
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "b7e99f9d-8331-cd16-8145-cc0177a1affc",
+      "cue_indices": [
+        3
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "b8748641-70e2-0b9d-5bcd-250f0ca1f581",
+      "cue_indices": [
+        2
+      ],
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "c7c78a9a-3974-a45b-a98d-2f1c450fd56e",
+      "cue_indices": [
+        12
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "c7c78a9a-3974-a45b-a98d-2f1c450fd56e",
+      "cue_indices": [
+        12
+      ],
+      "annotator": "Patrick"
+    },
+    {
+      "sentence_id": "db308b29-5ee8-6e82-095e-27e17b89e6da",
+      "cue_indices": [
+        3
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "e2648725-3bcf-bff4-efea-05ea0b59ae6e",
+      "cue_indices": [
+        0
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "e28a9fc7-1b89-d70c-6f00-dcd35105cc52",
+      "cue_indices": [
+        14
+      ],
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "eda5ad7f-8bc8-672a-bc28-9e75c5650c61",
+      "cue_indices": [
+        1
+      ],
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "eda5ad7f-8bc8-672a-bc28-9e75c5650c61",
+      "cue_indices": [
+        1
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "f0bf5509-5bdc-8fad-3e68-18d30b042c90",
+      "cue_indices": [
+        15
+      ],
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "f0bf5509-5bdc-8fad-3e68-18d30b042c90",
+      "cue_indices": [
+        15
+      ],
+      "annotator": "Leon"
+    },
+    {
+      "sentence_id": "fe68f324-924d-25d8-4b1c-1d95a25b0131",
+      "cue_indices": [
+        1
+      ],
+      "annotator": "Andy"
+    },
+    {
+      "sentence_id": "fe68f324-924d-25d8-4b1c-1d95a25b0131",
+      "cue_indices": [
+        1
+      ],
+      "annotator": "Patrick"
+    }
+  ]
+}

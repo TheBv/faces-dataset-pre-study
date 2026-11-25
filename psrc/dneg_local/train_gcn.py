@@ -17,13 +17,13 @@ from torch.nn.utils.rnn import pad_sequence
 from transformers import AutoTokenizer, PretrainedConfig, PreTrainedTokenizer, Trainer
 from transformers.data.data_collator import DataCollatorMixin
 
-from .data import load_hf_dataset, remove_cue_from_scope
+from .data import CONLL_DIR, load_hf_dataset, remove_cue_from_scope
 from .gcn_bert_nn_module import BERTResidualGATv2ContextGatedFusion
 from .metrics import compute_prf
 from .preprocessing import PreprocessorUtility
 from .spacy_utils import dep_dict, get_spacy_model, lang_dict, upos_dict
 from .telegram_callback import TelegramLoggingCallback, send_telegram_message
-from .train import (CUE_ID2LABEL, CUE_SPECIAL_TOKEN, DEFAULT_BERT, MODEL_DIR, SCOPE_ID2LABEL, count_too_long,
+from .train import (CUE_ID2LABEL, CUE_SPECIAL_TOKEN, DEFAULT_BERT, MODEL_DIR, RESULT_DIR, SCOPE_ID2LABEL, count_too_long,
                     evaluate_and_report, make_training_args)
 
 
@@ -31,8 +31,9 @@ def prepare_dataset_gcn(task: str,
                         variant: str,
                         tokenizer: PreTrainedTokenizer,
                         spacy_model: Any,
-                        max_length: int = 256) -> DatasetDict:
-    ds_dict = load_hf_dataset(task, variant)
+                        max_length: int = 256,
+                        conll_dir: str = CONLL_DIR) -> DatasetDict:
+    ds_dict = load_hf_dataset(task, variant, conll_dir)
     if task == "scope":
         ds_dict = ds_dict.map(remove_cue_from_scope)
     too_long = count_too_long(ds_dict, tokenizer, max_length)
@@ -206,12 +207,15 @@ def _train_gcn(task: str,
                learning_rate: float,
                max_length: int,
                seed: int,
-               lang: str) -> dict:
+               lang: str,
+               conll_dir: str = CONLL_DIR,
+               model_dir: str = None,
+               result_dir: str = RESULT_DIR) -> dict:
     tokenizer = AutoTokenizer.from_pretrained(bert_model, trust_remote_code=True)
     if task == "scope":
         tokenizer.add_special_tokens({"additional_special_tokens": [CUE_SPECIAL_TOKEN]})
     spacy_id = lang_dict[lang]
-    ds_dict = prepare_dataset_gcn(task, variant, tokenizer, get_spacy_model(lang=lang), max_length)
+    ds_dict = prepare_dataset_gcn(task, variant, tokenizer, get_spacy_model(lang=lang), max_length, conll_dir)
 
     id2label = CUE_ID2LABEL if task == "cue" else SCOPE_ID2LABEL
     label2id = {v: k for k, v in id2label.items()}
@@ -226,7 +230,7 @@ def _train_gcn(task: str,
         print(f"resizing token embeddings to {len(tokenizer)}")
         model.bert.resize_token_embeddings(len(tokenizer))
 
-    model_dir = f"{MODEL_DIR}/{task.upper()}_GAT/{exp_name}"
+    model_dir = model_dir or f"{MODEL_DIR}/{task.upper()}_GAT/{exp_name}"
     trainer = GCNTrainer(
         model=model,
         args=make_training_args(f"{model_dir}/checkpoints", epochs, batchsize, learning_rate, seed,
@@ -256,7 +260,8 @@ def _train_gcn(task: str,
                                {"task": task, "variant": variant, "architecture": model_architecture.__name__,
                                 "bert_model": bert_model, "spacy_model": spacy_id, "epochs": epochs,
                                 "batchsize": batchsize, "learning_rate": learning_rate,
-                                "max_length": max_length, "seed": seed})
+                                "max_length": max_length, "seed": seed, "conll_dir": conll_dir},
+                               result_dir=result_dir)
 
 
 def train_cue_gcn(exp_name: str,
@@ -268,9 +273,10 @@ def train_cue_gcn(exp_name: str,
                   learning_rate: float = 2e-5,
                   max_length: int = 256,
                   seed: int = 42,
-                  lang: str = "de") -> dict:
+                  lang: str = "de",
+                  **paths) -> dict:
     return _train_gcn("cue", exp_name, variant, model_architecture, bert_model, epochs, batchsize,
-                      learning_rate, max_length, seed, lang)
+                      learning_rate, max_length, seed, lang, **paths)
 
 
 def train_scope_gcn(exp_name: str,
@@ -282,6 +288,7 @@ def train_scope_gcn(exp_name: str,
                     learning_rate: float = 2e-5,
                     max_length: int = 256,
                     seed: int = 42,
-                    lang: str = "de") -> dict:
+                    lang: str = "de",
+                    **paths) -> dict:
     return _train_gcn("scope", exp_name, variant, model_architecture, bert_model, epochs, batchsize,
-                      learning_rate, max_length, seed, lang)
+                      learning_rate, max_length, seed, lang, **paths)
