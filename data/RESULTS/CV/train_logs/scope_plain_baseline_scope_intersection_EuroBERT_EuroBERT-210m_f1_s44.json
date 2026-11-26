@@ -1,0 +1,43 @@
+{
+  "config": {
+    "variant": "baseline_scope_intersection",
+    "conll_dir": "/mnt/vast/workspaces/CRC_NegLab/work/FDPS/data/neg_annotations/cv/fold1",
+    "task": "scope",
+    "architecture": "plain",
+    "bert_model": "EuroBERT/EuroBERT-210m",
+    "epochs": 10,
+    "batchsize": 16,
+    "learning_rate": 2e-05,
+    "max_length": 256,
+    "seed": 44,
+    "too_long": {
+      "train": 0,
+      "eval": 0,
+      "test": 0
+    }
+  },
+  "eval": {
+    "eval_loss": 0.36038342118263245,
+    "eval_precision": 0.7702702702702703,
+    "eval_recall": 0.8444444444444444,
+    "eval_f1": 0.8056537102473499,
+    "eval_accuracy": 0.9010791366906474,
+    "eval_support": 135,
+    "eval_runtime": 0.0749,
+    "eval_samples_per_second": 507.538,
+    "eval_steps_per_second": 40.069,
+    "epoch": 10.0
+  },
+  "test": {
+    "test_loss": 0.33162352442741394,
+    "test_precision": 0.7151898734177216,
+    "test_recall": 0.9076305220883534,
+    "test_f1": 0.8,
+    "test_accuracy": 0.8810526315789474,
+    "test_support": 249,
+    "test_runtime": 0.1354,
+    "test_samples_per_second": 531.878,
+    "test_steps_per_second": 36.936,
+    "epoch": 10.0
+  }
+}

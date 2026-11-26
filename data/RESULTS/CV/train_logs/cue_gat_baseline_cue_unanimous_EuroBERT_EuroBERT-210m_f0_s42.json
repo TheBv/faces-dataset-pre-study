@@ -1,0 +1,39 @@
+{
+  "config": {
+    "task": "cue",
+    "variant": "baseline_cue_unanimous",
+    "architecture": "BERTResidualGATv2ContextGatedFusion",
+    "bert_model": "EuroBERT/EuroBERT-210m",
+    "spacy_model": "de_core_news_sm",
+    "epochs": 10,
+    "batchsize": 16,
+    "learning_rate": 2e-05,
+    "max_length": 256,
+    "seed": 42,
+    "conll_dir": "/mnt/vast/workspaces/CRC_NegLab/work/FDPS/data/neg_annotations/cv/fold0"
+  },
+  "eval": {
+    "eval_loss": 0.029229581356048584,
+    "eval_precision": 0.9655172413793104,
+    "eval_recall": 0.8484848484848485,
+    "eval_f1": 0.9032258064516129,
+    "eval_accuracy": 0.9955223880597015,
+    "eval_support": 33,
+    "eval_runtime": 3.0897,
+    "eval_samples_per_second": 51.138,
+    "eval_steps_per_second": 3.237,
+    "epoch": 10.0
+  },
+  "test": {
+    "test_loss": 0.02434445545077324,
+    "test_precision": 0.8448275862068966,
+    "test_recall": 0.8909090909090909,
+    "test_f1": 0.8672566371681416,
+    "test_accuracy": 0.9938549774682507,
+    "test_support": 55,
+    "test_runtime": 4.582,
+    "test_samples_per_second": 57.18,
+    "test_steps_per_second": 3.71,
+    "epoch": 10.0
+  }
+}
