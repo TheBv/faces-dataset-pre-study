@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "interviews": [
+      "36",
+      "14",
+      "2",
+      "15"
+    ],
+    "cue_model": "D-NEG/cue-gat-de-sfu",
+    "scope_model": "D-NEG/scope-gat-de-sfu",
+    "sentences": 210,
+    "scope_groups": 48,
+    "bootstrap": 5000,
+    "bootstrap_unit": "sentence",
+    "truncated": 0
+  },
+  "results": [
+    {
+      "task": "cue",
+      "gold": "annotator:Andy",
+      "precision": 0.8928571428571429,
+      "recall": 0.78125,
+      "f1": 0.8333333333333334,
+      "exact_match": 0.9302325581395349,
+      "units": 129,
+      "gold_positives": 32,
+      "f1_ci_low": 0.7058823529411765,
+      "f1_ci_high": 0.9285714285714286
+    },
+    {
+      "task": "cue",
+      "gold": "annotator:Leon",
+      "precision": 1.0,
+      "recall": 0.7241379310344828,
+      "f1": 0.8400000000000001,
+      "exact_match": 0.9463087248322147,
+      "units": 149,
+      "gold_positives": 29,
+      "f1_ci_low": 0.717948717948718,
+      "f1_ci_high": 0.9333333333333333
+    },
+    {
+      "task": "cue",
+      "gold": "annotator:Patrick",
+      "precision": 0.8260869565217391,
+      "recall": 0.6785714285714286,
+      "f1": 0.7450980392156864,
+      "exact_match": 0.9154929577464789,
+      "units": 142,
+      "gold_positives": 28,
+      "f1_ci_low": 0.5641025641025641,
+      "f1_ci_high": 0.8727272727272727
+    },
+    {
+      "task": "cue",
+      "gold": "annotators",
+      "precision": 0.9027777777777778,
+      "recall": 0.7303370786516854,
+      "f1": 0.8074534161490682,
+      "exact_match": 0.930952380952381,
+      "units": 420,
+      "gold_positives": 89,
+      "f1_ci_low": 0.7111111111111111,
+      "f1_ci_high": 0.8875
+    },
+    {
+      "task": "cue",
+      "gold": "human",
+      "precision": 0.8764044943820225,
+      "recall": 0.8764044943820225,
+      "f1": 0.8764044943820225,
+      "exact_match": 0.9476190476190476,
+      "units": 420,
+      "gold_positives": 89,
+      "f1_ci_low": 0.8059597844112769,
+      "f1_ci_high": 0.9375
+    },
+    {
+      "task": "cue",
+      "gold": "reference",
+      "precision": 1.0,
+      "recall": 0.72,
+      "f1": 0.8372093023255813,
+      "exact_match": 0.9333333333333333,
+      "units": 210,
+      "gold_positives": 50,
+      "f1_ci_low": 0.75,
+      "f1_ci_high": 0.9074494949494943
+    },
+    {
+      "task": "scope",
+      "gold": "annotator:Andy",
+      "precision": 0.5641025641025641,
+      "recall": 0.3697478991596639,
+      "f1": 0.4467005076142132,
+      "exact_match": 0.125,
+      "units": 32,
+      "gold_positives": 119,
+      "f1_ci_low": 0.2916597682119205,
+      "f1_ci_high": 0.5921084568216657
+    },
+    {
+      "task": "scope",
+      "gold": "annotator:Leon",
+      "precision": 0.84,
+      "recall": 0.40384615384615385,
+      "f1": 0.5454545454545454,
+      "exact_match": 0.2222222222222222,
+      "units": 27,
+      "gold_positives": 104,
+      "f1_ci_low": 0.36521394064872326,
+      "f1_ci_high": 0.6995627802690582
+    },
+    {
+      "task": "scope",
+      "gold": "annotator:Patrick",
+      "precision": 0.49295774647887325,
+      "recall": 0.3465346534653465,
+      "f1": 0.4069767441860465,
+      "exact_match": 0.14285714285714285,
+      "units": 28,
+      "gold_positives": 101,
+      "f1_ci_low": 0.25,
+      "f1_ci_high": 0.5780416463542029
+    },
+    {
+      "task": "scope",
+      "gold": "annotators",
+      "precision": 0.6080402010050251,
+      "recall": 0.3734567901234568,
+      "f1": 0.46271510516252384,
+      "exact_match": 0.16091954022988506,
+      "units": 87,
+      "gold_positives": 324,
+      "f1_ci_low": 0.3317523985666397,
+      "f1_ci_high": 0.5882415652828294
+    },
+    {
+      "task": "scope",
+      "gold": "human",
+      "precision": 0.896551724137931,
+      "recall": 0.896551724137931,
+      "f1": 0.896551724137931,
+      "exact_match": 0.7837837837837838,
+      "units": 74,
+      "gold_positives": 290,
+      "f1_ci_low": 0.804050741918389,
+      "f1_ci_high": 0.981484321745058
+    },
+    {
+      "task": "scope",
+      "gold": "reference",
+      "precision": 0.5833333333333334,
+      "recall": 0.3620689655172414,
+      "f1": 0.44680851063829785,
+      "exact_match": 0.16666666666666666,
+      "units": 48,
+      "gold_positives": 174,
+      "f1_ci_low": 0.32542305622814094,
+      "f1_ci_high": 0.5675693598107391
+    }
+  ]
+}
