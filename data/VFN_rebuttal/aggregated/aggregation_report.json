@@ -1,0 +1,188 @@
+{
+  "method": "cue union + regularized binary Dawid-Skene MAP-EM scope aggregation",
+  "version": 1,
+  "fit_split": "all",
+  "include_garbled": false,
+  "ambiguous_alignment_sentence_ids": [],
+  "counts": {
+    "sentences": 416,
+    "positive_sentences": 68,
+    "single_annotator_sentences": 0,
+    "cue_union_tokens": 91,
+    "cue_tokens_added_beyond_unanimity": 22,
+    "agreed_scope_groups": 37,
+    "scope_groups": 79,
+    "ambiguous_alignment_groups": 0,
+    "overlap_union_groups": 10,
+    "disputed_scope_tokens": 138,
+    "single_source_scope_tokens": 184,
+    "low_confidence_disputed_scope_tokens": 138,
+    "probabilistic_scope_groups": 32,
+    "single_source_scope_groups": 10
+  },
+  "splits": {
+    "train": {
+      "sentences": 416,
+      "scope_groups": 79
+    }
+  },
+  "excluded_garbled_annotations": [],
+  "sentences_with_no_usable_annotation": [],
+  "source_annotation_rows_sha256": "53f04cf1529b1a50167ac66131cf054c3bf304cdff7bc75973c85e765995be10",
+  "sample_sha256": "fe3c8d43aeda4995d12f5688ef4b370f772ecb70b33c4065934b4cb498583a94",
+  "model": {
+    "prevalence": 0.42403320051205734,
+    "annotators": {
+      "Leon": {
+        "sensitivity": 0.9346722806208986,
+        "specificity": 0.901172443361821
+      },
+      "Patrick": {
+        "sensitivity": 0.8980093397929223,
+        "specificity": 0.9432791522481028
+      }
+    },
+    "converged": true,
+    "iterations": 535,
+    "max_parameter_change": 9.97851379302972e-09,
+    "training_tokens": 935,
+    "response_patterns": 4,
+    "prior_strength": 10.0,
+    "prior_accuracy_mode": 0.9,
+    "initial_accuracy": 0.9,
+    "tolerance": 1e-08,
+    "max_iterations": 1000,
+    "training_ratings_per_annotator": {
+      "Leon": 935,
+      "Patrick": 935
+    }
+  },
+  "sensitivity_models": {
+    "weaker_prior": {
+      "prevalence": 0.4253174013271299,
+      "annotators": {
+        "Leon": {
+          "sensitivity": 0.9344566453218799,
+          "specificity": 0.9025577015390331
+        },
+        "Patrick": {
+          "sensitivity": 0.8962402921159403,
+          "specificity": 0.944249859530124
+        }
+      },
+      "converged": true,
+      "iterations": 975,
+      "max_parameter_change": 9.912274556711509e-09,
+      "training_tokens": 935,
+      "response_patterns": 4,
+      "prior_strength": 5.0,
+      "prior_accuracy_mode": 0.9,
+      "initial_accuracy": 0.9,
+      "tolerance": 1e-08,
+      "max_iterations": 1000,
+      "training_ratings_per_annotator": {
+        "Leon": 935,
+        "Patrick": 935
+      }
+    },
+    "stronger_prior": {
+      "prevalence": 0.42332837530614736,
+      "annotators": {
+        "Leon": {
+          "sensitivity": 0.9341463786503784,
+          "specificity": 0.900393657795075
+        },
+        "Patrick": {
+          "sensitivity": 0.8988529379990975,
+          "specificity": 0.942103387187838
+        }
+      },
+      "converged": true,
+      "iterations": 292,
+      "max_parameter_change": 9.723940208594684e-09,
+      "training_tokens": 935,
+      "response_patterns": 4,
+      "prior_strength": 20.0,
+      "prior_accuracy_mode": 0.9,
+      "initial_accuracy": 0.9,
+      "tolerance": 1e-08,
+      "max_iterations": 1000,
+      "training_ratings_per_annotator": {
+        "Leon": 935,
+        "Patrick": 935
+      }
+    },
+    "initial_accuracy_0.7": {
+      "prevalence": 0.4240332010645257,
+      "annotators": {
+        "Leon": {
+          "sensitivity": 0.9346722805356118,
+          "specificity": 0.9011724440872557
+        },
+        "Patrick": {
+          "sensitivity": 0.8980093388074775,
+          "specificity": 0.943279152312072
+        }
+      },
+      "converged": true,
+      "iterations": 567,
+      "max_parameter_change": 9.997897287838953e-09,
+      "training_tokens": 935,
+      "response_patterns": 4,
+      "prior_strength": 10.0,
+      "prior_accuracy_mode": 0.9,
+      "initial_accuracy": 0.7,
+      "tolerance": 1e-08,
+      "max_iterations": 1000,
+      "training_ratings_per_annotator": {
+        "Leon": 935,
+        "Patrick": 935
+      }
+    },
+    "initial_accuracy_0.97": {
+      "prevalence": 0.4240332006715254,
+      "annotators": {
+        "Leon": {
+          "sensitivity": 0.9346722806011962,
+          "specificity": 0.9011724435748553
+        },
+        "Patrick": {
+          "sensitivity": 0.8980093395035286,
+          "specificity": 0.9432791522629027
+        }
+      },
+      "converged": true,
+      "iterations": 529,
+      "max_parameter_change": 9.984226667647533e-09,
+      "training_tokens": 935,
+      "response_patterns": 4,
+      "prior_strength": 10.0,
+      "prior_accuracy_mode": 0.9,
+      "initial_accuracy": 0.97,
+      "tolerance": 1e-08,
+      "max_iterations": 1000,
+      "training_ratings_per_annotator": {
+        "Leon": 935,
+        "Patrick": 935
+      }
+    }
+  },
+  "sensitivity_changed_scope_tokens": {
+    "weaker_prior": 0,
+    "stronger_prior": 0,
+    "initial_accuracy_0.7": 0,
+    "initial_accuracy_0.97": 0
+  },
+  "baseline_changed_scope_tokens": {
+    "scope_union": 138,
+    "scope_intersection": 0
+  },
+  "warnings": [],
+  "limitations": [
+    "Model probabilities are conditional on MAP parameters, not calibrated confidence.",
+    "Single-source scopes are copied; their posterior is null.",
+    "Ambiguous cue components retain exact-set proposals and can have overlapping cues.",
+    "Token decisions preserve unanimous votes; only disagreements use the model.",
+    "Cue/scope subword boundaries are preserved in sources, not inferred in the reference."
+  ]
+}
